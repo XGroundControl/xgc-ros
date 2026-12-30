@@ -1,0 +1,16 @@
+{
+  "context": {
+    "Dockerfile": "sha256:06e5a2e5d87e696c1e5c88ccd18d3228c69456313169c260c4f549fd9ae20d50",
+    "gazebo.txt": "sha256:657c5e4c6da37d9627c25170ae6d882132544829c0635482c742877f04b9ff7b",
+    "ros.txt": "sha256:b8508d3719d472c756e7d6450788f811e0ddded938b00d1fcbf9944048b22052"
+  },
+  "gazebo": "a706bc021f1d775214e264d2584063384da2b4b3",
+  "image": "docker.io/library/ubuntu",
+  "index": "sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09",
+  "linux": {
+    "amd64": "sha256:2cdbdced2e493da98397988c0b9d4da21e8d4e4294a9bda51ee17d2df95e246a",
+    "arm64": "sha256:90aa95dc2dc1c90f4757324b71c82f19bcafc69e46b22ac44fa3aeef7541a563"
+  },
+  "release": "24.04",
+  "schema": "noetic.local-builder.v1"
+}

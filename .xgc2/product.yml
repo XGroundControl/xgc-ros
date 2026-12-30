@@ -1,0 +1,42 @@
+schema: xgc2.product.v1
+id: xgc-ros-noetic
+name: Noetic for Ubuntu 24.04
+kind: toolchain-apt
+version: 1.0.1-1
+summary: Selected ROS 1 Noetic packages and headless Gazebo Classic 11 in an isolated prefix on Ubuntu 24.04.
+apt:
+  distribution: noble
+  install:
+    - xgc-ros-noetic
+  packages:
+    - xgc-ros-noetic
+  depends:
+    - python3
+    - fonts-dejavu-core
+    - python3-netifaces
+    - python3-psutil
+    - python3-setuptools
+    - python3-pycryptodome
+    - sbcl
+usage:
+  install: sudo apt install xgc-ros-noetic
+  smoke_test: |
+    source /opt/ros/noetic/setup.bash
+    rosversion -d
+  notes: |
+    Load this environment in a clean shell. Keep ROS 2 Jazzy in a separate shell.
+    The ROS profile excludes control_msgs, four_wheel_steering_msgs and
+    their dependent controllers and tests. See README.md for the exact scope.
+    Gazebo includes only the reviewed headless resources. Full GUI assets,
+    examples, gazebo_ros, tutorials and GeographicLib model data are excluded.
+ownership:
+  paths:
+    - /opt/ros/noetic
+    - /usr/share/doc/xgc-ros-noetic
+release:
+  repository: XGroundControl/xgc-ros
+  ref: main
+  workflow: release.yml
+  ci_workflow: ci.yml
+  apt_versions:
+    noble: 1.0.1-1~noble

@@ -1,0 +1,145 @@
+ROS Noetic supplementary media notices
+
+The ROS and RQt logos are excluded from the installed package.
+See records.json for the reviewed upstream paths, source blobs and upstream records. The package declarations below are reproduced as published. They do not identify individual image authors. Names and marks remain subject to their respective terms.
+
+Controller plugins
+The ros_control repository supplies the following license.
+
+https://github.com/ros-o/ros_control/blob/633c3746a9b109056658b862ff7d765cc85ec9da/LICENSE
+BSD 3-Clause License
+
+Copyright (C) 2008-2012 hiDOF, Inc & Willow Garage, Inc
+Copyright (C) 2013-2017 PAL Robotics S.L.
+Copyright note valid unless otherwise stated in individual files.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+RViz
+The four primitive meshes are loaded by the Shape renderer. The RViz graphics dedication and package license follow. The upstream dedication does not enumerate individual mesh filenames.
+
+https://github.com/ros-visualization/rviz/blob/c4964de840d97b1377456a2054662551816b0a54/README.md#L18-L61
+This package contains Public Domain icons downloaded from http://tango.freedesktop.org/releases/.
+
+Other icons and graphics contained in this package are released into the Public Domain as well.
+
+Copyright notice for all icons and graphics in this package:
+
+```
+Public Domain Dedication
+
+Copyright-Only Dedication (based on United States law) or Public Domain
+Certification
+
+The person or persons who have associated work with this document (the
+"Dedicator" or "Certifier") hereby either (a) certifies that, to the best
+of his knowledge, the work of authorship identified is in the public
+domain of the country from which the work is published, or (b)
+hereby dedicates whatever copyright the dedicators holds in the work
+of authorship identified below (the "Work") to the public domain. A
+certifier, moreover, dedicates any copyright interest he may have in
+the associated work, and for these purposes, is described as a
+"dedicator" below.
+
+A certifier has taken reasonable steps to verify the copyright
+status of this work. Certifier recognizes that his good faith efforts
+may not shield him from liability if in fact the work certified is not
+in the public domain.
+
+Dedicator makes this dedication for the benefit of the public at
+large and to the detriment of the Dedicator's heirs and successors.
+Dedicator intends this dedication to be an overt act of relinquishment
+in perpetuity of all present and future rights under copyright law,
+whether vested or contingent, in the Work. Dedicator understands that
+such relinquishment of all rights includes the relinquishment of all
+rights to enforce (by lawsuit or otherwise) those copyrights in the
+Work.
+
+Dedicator recognizes that, once placed in the public domain, the Work
+may be freely reproduced, distributed, transmitted, used, modified,
+built upon, or otherwise exploited by anyone for any purpose, commercial
+or non-commercial, and in any way, including by methods that have not
+yet been invented or conceived.
+```
+
+Source: http://creativecommons.org/licenses/publicdomain/
+
+
+https://github.com/ros-visualization/rviz/blob/c4964de840d97b1377456a2054662551816b0a54/LICENSE
+Copyright Robert Haschke, Bielefeld University
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+
+Qt GUI and RQt
+The dashboard contains SVG controls and legacy PNG resources. The upstream package declares BSD and installs the complete images directory. Some resources entered the repository in an external import. No separate media grant is identified. The ROS and RQt application images are omitted from the installation. The package declarations do not establish trademark rights.
+
+qt_gui
+https://github.com/ros-o/qt_gui_core/blob/fa7fb9b6e5d4056f7bbe60f07482172353e6bd02/qt_gui/package.xml
+  <license>BSD</license>
+
+rqt_controller_manager
+https://github.com/ros-o/ros_control/blob/633c3746a9b109056658b862ff7d765cc85ec9da/rqt_controller_manager/package.xml
+  <license>BSD</license>
+
+rqt_gui
+https://github.com/ros-o/rqt/blob/b60614458bbfe94e2b5239f14e4536386000e6d0/rqt_gui/package.xml
+  <license>BSD</license>
+
+rqt_robot_dashboard
+https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/package.xml
+  <license>BSD</license>
+
+rviz
+https://github.com/ros-visualization/rviz/blob/c4964de840d97b1377456a2054662551816b0a54/package.xml
+  <license>BSD</license>
+  <license>Creative Commons</license>

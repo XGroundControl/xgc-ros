@@ -1,0 +1,310 @@
+{
+  "debianIndex": {
+    "archive": "https://deb.debian.org/debian/",
+    "inReleaseSHA256": "70e0713d8d03aab0c0c75bb4d28b5fd19591c0abbb3a95d8b7f50273dd8154d8",
+    "index": "main/source/Sources.xz",
+    "sourcesSHA256": "6dff4c0b8b6b9f4ff51be900e1cc6ab3b13e832b9b83fb21e3a60b7e8c4b868a",
+    "suite": "sid"
+  },
+  "manifestFormats": {
+    "1": {
+      "fileSHA256": "8e68f9ada785171c276f857764264abcd154c511107f24f82efb07a10953fd29",
+      "sectionSHA256": "6d29dbf75912aea1ba652fd195b1b83d9772e7028c7d24fa5ae0d555f6c20711",
+      "url": "https://github.com/ros-infrastructure/rep/blob/11ca24a41f31480dfb9562ba99f2a5b93d3ebda5/rep-0127.rst#L295-L312"
+    },
+    "2": {
+      "fileSHA256": "fa3a407cbba8553685d6244a779f352b7d220df33944c85a9d30c4872a9f133e",
+      "sectionSHA256": "6d29dbf75912aea1ba652fd195b1b83d9772e7028c7d24fa5ae0d555f6c20711",
+      "url": "https://github.com/ros-infrastructure/rep/blob/11ca24a41f31480dfb9562ba99f2a5b93d3ebda5/rep-0140.rst#L338-L355"
+    },
+    "3": {
+      "fileSHA256": "52675261dce8717f0e2f5955c5f776c8e53aa72e1201dacca4b8641dfb8ad60d",
+      "sectionSHA256": "ba6dce81aeeec8e3a8f76e142f6d6ff2ce732d450160e8b6aad273d4a6f55d59",
+      "url": "https://github.com/ros-infrastructure/rep/blob/11ca24a41f31480dfb9562ba99f2a5b93d3ebda5/rep-0149.rst#L465-L482"
+    }
+  },
+  "originalFiles": {
+    "NOTICE": "b51f0bef44ce23bee7d639688206dd3300b480ec669a08c92458df52a98fa52e",
+    "debian/message_generation.copyright": "de569cd0fb3e1cd4efa6fe806b7889f75586c5f2624fb1604213519d974bf932",
+    "debian/message_runtime.copyright": "61cdb4b739672c07687ace18874a3ec4c9f3ce55851c2b387918c2344cb9fd25",
+    "debian/navigation_msgs.copyright": "e292ae2c6303770576472292783f0de4a23d7a3edceb06191bfa12b1ca3d88bb",
+    "debian/pcl_msgs.copyright": "b340c0ed0e60d16a7106f8fcd151a3c90385c91570dbf824e523ace46b77efe0",
+    "debian/ros_comm_msgs.copyright": "900deacf174d5022ac86dc121f415217ba53ad144d83a570b29fe59ee5f052a5",
+    "debian/ros_comm_msgs.watch": "c54ba3fa41fbd0df9f38407311fc7f150abc13a12ae3af047a82bd4187d02a78",
+    "release/map_msgs.copyright": "545c152a3491d4ec7b2d21352392190140db9d56ace17ede348a03644a8d5e41",
+    "release/move_base_msgs.copyright": "cf18160bf1e6a6700124802db2d7bddc2f64b5e6a687786c938f59f3ab1ba083",
+    "release/rosgraph_msgs.copyright": "b8dc3114c0c4da24a60bca65e91ae5009df947f729d9e59c571dc6ec3975a9f3",
+    "release/std_srvs.copyright": "59f16f2cf3e57a436b46adb4ef3adfaafc2550ed11736aac1417f7bc239a0080"
+  },
+  "packages": {
+    "map_msgs": {
+      "additionalCopyright": "2013 St\u00e9phane Magnenat <stephane@magnenat.net>",
+      "additionalEvidence": "debian-source-match",
+      "additionalTerms": "BSD-2-clause",
+      "commit": "18fc8567a6ff86ca3b48370c610b2300c3f561f2",
+      "format": "1",
+      "license": "BSD",
+      "manifest": "licenses/navigation_msgs/c131ef8baba1e43734b8bd231617337a884bf94131d0227325fca07812dc3dec.xml",
+      "manifestSHA256": "c131ef8baba1e43734b8bd231617337a884bf94131d0227325fca07812dc3dec",
+      "releaseCopyright": "release/map_msgs.copyright",
+      "releaseManifest": "https://github.com/ros-gbp/navigation_msgs-release/blob/fe83469eee49b0de326ba9c044ede8577d617acf/package.xml",
+      "releaseTag": "debian/ros-noetic-map-msgs_1.14.2-1_focal",
+      "source": "navigation_msgs",
+      "type": "message-interface",
+      "upstream": "https://github.com/ros-planning/navigation_msgs/blob/18fc8567a6ff86ca3b48370c610b2300c3f561f2/map_msgs/package.xml",
+      "version": "1.14.2"
+    },
+    "message_generation": {
+      "additionalCopyright": "2011-2015 Willow Garage, Inc.",
+      "additionalEvidence": "debian-source-match",
+      "additionalTerms": "BSD-3-clause",
+      "commit": "6dd393ba9c6a398784da4039c162fc9186f19796",
+      "format": "1",
+      "license": "BSD",
+      "manifest": "licenses/message_generation/9f282c7bc084cedd366618038f208c2cddc5421309c83a17281e7a98558601ea.xml",
+      "manifestSHA256": "9f282c7bc084cedd366618038f208c2cddc5421309c83a17281e7a98558601ea",
+      "releaseCopyright": null,
+      "releaseManifest": "https://github.com/ros-gbp/message_generation-release/blob/8445f21558e744bd2bc57ea230f6bc037b8c33a6/package.xml",
+      "releaseTag": "debian/ros-noetic-message-generation_0.4.1-1_focal",
+      "source": "message_generation",
+      "type": "dependency-export",
+      "upstream": "https://github.com/ros/message_generation/blob/6dd393ba9c6a398784da4039c162fc9186f19796/package.xml",
+      "version": "0.4.1"
+    },
+    "message_runtime": {
+      "additionalCopyright": "2011-2015 Willow Garage, Inc.",
+      "additionalEvidence": "debian-source-match",
+      "additionalTerms": "BSD-3-clause",
+      "commit": "ebd0e5fc1b66f69c8301dfef55b31ceed83c1e15",
+      "format": "1",
+      "license": "BSD",
+      "manifest": "licenses/message_runtime/6aa8c9d0ee690112118d8cb4b037cbae1826d2e5eb61118617bf594b4d26a57c.xml",
+      "manifestSHA256": "6aa8c9d0ee690112118d8cb4b037cbae1826d2e5eb61118617bf594b4d26a57c",
+      "releaseCopyright": null,
+      "releaseManifest": "https://github.com/ros-gbp/message_runtime-release/blob/2aabb856d2d234802248c852466c08a074e2dfda/package.xml",
+      "releaseTag": "debian/ros-noetic-message-runtime_0.4.13-1_focal",
+      "source": "message_runtime",
+      "type": "dependency-export",
+      "upstream": "https://github.com/ros/message_runtime/blob/ebd0e5fc1b66f69c8301dfef55b31ceed83c1e15/package.xml",
+      "version": "0.4.13"
+    },
+    "move_base_msgs": {
+      "additionalCopyright": "2009 Willow Garage, Inc.",
+      "additionalEvidence": "debian-source-match",
+      "additionalTerms": "BSD-3-clause",
+      "commit": "18fc8567a6ff86ca3b48370c610b2300c3f561f2",
+      "format": "1",
+      "license": "BSD",
+      "manifest": "licenses/navigation_msgs/844a0890fea03415f132ccc0b70f98cc38ee2c59b791ee94f150e17b9a3ee91c.xml",
+      "manifestSHA256": "844a0890fea03415f132ccc0b70f98cc38ee2c59b791ee94f150e17b9a3ee91c",
+      "releaseCopyright": "release/move_base_msgs.copyright",
+      "releaseManifest": "https://github.com/ros-gbp/navigation_msgs-release/blob/433142395179d8a5f92be89535d3ec67eb8c0828/package.xml",
+      "releaseTag": "debian/ros-noetic-move-base-msgs_1.14.2-1_focal",
+      "source": "navigation_msgs",
+      "type": "message-interface",
+      "upstream": "https://github.com/ros-planning/navigation_msgs/blob/18fc8567a6ff86ca3b48370c610b2300c3f561f2/move_base_msgs/package.xml",
+      "version": "1.14.2"
+    },
+    "pcl_msgs": {
+      "additionalCopyright": "2011-2012 Willow Garage, Inc.",
+      "additionalEvidence": "debian-source-match",
+      "additionalTerms": "BSD-3-clause",
+      "commit": "ddcc8e14729f0b3b2dca21c4be463fe65fa72c65",
+      "format": "1",
+      "license": "BSD",
+      "manifest": "licenses/pcl_msgs/5af0c234d61c98f557a0dfe32f9796e4253518aea186df8c125afde0924bf140.xml",
+      "manifestSHA256": "5af0c234d61c98f557a0dfe32f9796e4253518aea186df8c125afde0924bf140",
+      "releaseCopyright": null,
+      "releaseManifest": "https://github.com/ros-gbp/pcl_msgs-release/blob/7ae2394c3d6f204ccd10c30e8c17dd9666af69d7/package.xml",
+      "releaseTag": "debian/ros-noetic-pcl-msgs_0.3.0-1_focal",
+      "source": "pcl_msgs",
+      "type": "message-interface",
+      "upstream": "https://github.com/ros-perception/pcl_msgs/blob/ddcc8e14729f0b3b2dca21c4be463fe65fa72c65/package.xml",
+      "version": "0.3.0"
+    },
+    "rosgraph_msgs": {
+      "additionalCopyright": "2008, Willow Garage, Inc.",
+      "additionalEvidence": "debian-source-match-with-header-difference",
+      "additionalTerms": "BSD-3-clause",
+      "commit": "2475ee81a55297a8e8007fea4d5bffaad36a2401",
+      "format": "1",
+      "license": "BSD",
+      "manifest": "licenses/ros_comm_msgs/e5fc462a59acca371dbedcf97a303d5c9dfba10bd946053ecba09bef32cd94ab.xml",
+      "manifestSHA256": "e5fc462a59acca371dbedcf97a303d5c9dfba10bd946053ecba09bef32cd94ab",
+      "releaseCopyright": "release/rosgraph_msgs.copyright",
+      "releaseManifest": "https://github.com/ros-gbp/ros_comm_msgs-release/blob/69bcb9821fa90bb12d718be043e4c168ece142cf/package.xml",
+      "releaseTag": "debian/ros-noetic-rosgraph-msgs_1.11.4-1_focal",
+      "source": "ros_comm_msgs",
+      "type": "message-interface",
+      "upstream": "https://github.com/ros/ros_comm_msgs/blob/2475ee81a55297a8e8007fea4d5bffaad36a2401/rosgraph_msgs/package.xml",
+      "version": "1.11.4"
+    },
+    "std_srvs": {
+      "additionalCopyright": "2008, Willow Garage, Inc.",
+      "additionalEvidence": "debian-source-match-with-header-difference",
+      "additionalTerms": "BSD-3-clause",
+      "commit": "2475ee81a55297a8e8007fea4d5bffaad36a2401",
+      "format": "1",
+      "license": "BSD",
+      "manifest": "licenses/ros_comm_msgs/2d3ff17d6fe7fc59e29d640ac00e6929043e2c05fdadf221472581e1b0dffe13.xml",
+      "manifestSHA256": "2d3ff17d6fe7fc59e29d640ac00e6929043e2c05fdadf221472581e1b0dffe13",
+      "releaseCopyright": "release/std_srvs.copyright",
+      "releaseManifest": "https://github.com/ros-gbp/ros_comm_msgs-release/blob/8e26d5b2ce1acdcd41d70dbcd090765816aec1de/package.xml",
+      "releaseTag": "debian/ros-noetic-std-srvs_1.11.4-1_focal",
+      "source": "ros_comm_msgs",
+      "type": "message-interface",
+      "upstream": "https://github.com/ros/ros_comm_msgs/blob/2475ee81a55297a8e8007fea4d5bffaad36a2401/std_srvs/package.xml",
+      "version": "1.11.4"
+    }
+  },
+  "releaseIndex": {
+    "sha256": "b66a1facc8c60576557686dde63bbeb91c8a97b8efd3127fa456fe7f9c8775ae",
+    "url": "https://github.com/ros/rosdistro/blob/e1ed3b6f6d6758a73b384fca1852397135857ee2/noetic/distribution.yaml"
+  },
+  "rosManifestSHA256": "1267d56bf0f37a160071dc3d380984a6dd612003be1c7f2070e8de6611d2cdec",
+  "schema": "noetic.bsd-declarations.v1",
+  "sourceMatches": {
+    "message_generation": {
+      "copyrightSourceFieldDiffers": false,
+      "identicalSourceFiles": {
+        "CMakeLists.txt": "98402beb04ef153409d981fe20744a9054abe6b025633e41eeedc6e86192ea4c",
+        "package.xml": "9f282c7bc084cedd366618038f208c2cddc5421309c83a17281e7a98558601ea"
+      },
+      "original": {
+        "sha256": "90ab9649f594d5d007d735bd056f777e5f72bfb4f11f2b891fa5c5139f0a5e2f",
+        "size": 726,
+        "url": "https://deb.debian.org/debian/pool/main/r/ros-message-generation/ros-message-generation_0.4.1.orig.tar.gz"
+      },
+      "originalCopyright": "debian/message_generation.copyright",
+      "package": "ros-message-generation",
+      "packaging": {
+        "sha256": "2c714b7587f07bd6451223eec2be6c63644b46cd64638d2822ce479d17a56ab1",
+        "size": 3136,
+        "url": "https://deb.debian.org/debian/pool/main/r/ros-message-generation/ros-message-generation_0.4.1-6.debian.tar.xz"
+      },
+      "recordSHA256": "e940ff169b788b2517bce7f9ef934231af5227c4a3c659a617b8182f3ea7beb6",
+      "version": "0.4.1-6"
+    },
+    "message_runtime": {
+      "copyrightSourceFieldDiffers": false,
+      "identicalSourceFiles": {
+        ".gitignore": "4600d1eadad61579d602f7b4cd4f1c13a7a989e112c119d766204df1bf1f993c",
+        "CMakeLists.txt": "7f3d88078a5b89acfa74068e21d4b7112e8c153c70e7ce89659d124574e14698",
+        "package.xml": "6aa8c9d0ee690112118d8cb4b037cbae1826d2e5eb61118617bf594b4d26a57c"
+      },
+      "original": {
+        "sha256": "c5f97145b5095389d2459c0e7d879c07f5878d0b7ec84b5c388abddfd52bf448",
+        "size": 776,
+        "url": "https://deb.debian.org/debian/pool/main/r/ros-message-runtime/ros-message-runtime_0.4.13.orig.tar.gz"
+      },
+      "originalCopyright": "debian/message_runtime.copyright",
+      "package": "ros-message-runtime",
+      "packaging": {
+        "sha256": "60742787c4ae5447aa3aec02f482fe83184a387fe2b6fdb9a4912b632b8aee61",
+        "size": 2796,
+        "url": "https://deb.debian.org/debian/pool/main/r/ros-message-runtime/ros-message-runtime_0.4.13-6.debian.tar.xz"
+      },
+      "recordSHA256": "412b67472f126f6ebf49f3a9f52b2dd26da4ab3522b1fa8f4f43384872deb29e",
+      "version": "0.4.13-6"
+    },
+    "navigation_msgs": {
+      "copyrightSourceFieldDiffers": false,
+      "identicalSourceFiles": {
+        "README.md": "becd3802b866325b1116e001155c0d5ed88b0671431b7e36d9253577b03a2142",
+        "map_msgs/CHANGELOG.rst": "a043b543ceba04402f7498e0c48f157a5de5bc8bcd6732e10ee6ea5f4ad91308",
+        "map_msgs/CMakeLists.txt": "3039d3c61d42ad4a72e69b8519e5099064bb5aaaa2e75d365366959a83393e9e",
+        "map_msgs/msg/OccupancyGridUpdate.msg": "07fc24465284ee2762d3c96eb15a64aed7072256254d837a8bcbcc7815743b61",
+        "map_msgs/msg/PointCloud2Update.msg": "e8d77c411ff41f01bed39646356adc71234ec973b74ea7f22dd51aa788fbbfd6",
+        "map_msgs/msg/ProjectedMap.msg": "e863726262acdfc7031046fe4d1f2de369940d81ad1b8e2fd82b5a07d5ec3c72",
+        "map_msgs/msg/ProjectedMapInfo.msg": "afb747f6382d6683a30d6f835d85eee44e21bfc4eb86b100b8d6a0cce7fde2db",
+        "map_msgs/package.xml": "c131ef8baba1e43734b8bd231617337a884bf94131d0227325fca07812dc3dec",
+        "map_msgs/srv/GetMapROI.srv": "c8f659e2f3d5c495aaef5b50b7de0523f470878a396db02bbc3d65cf1944fcb2",
+        "map_msgs/srv/GetPointMap.srv": "8490fe8c31a7a94cacba03283f5adcb15b76f95c7d1deb4de605aabc5a528db4",
+        "map_msgs/srv/GetPointMapROI.srv": "63a47b19030611eacf6f19a476d920daddb69d67b2227397e803f29f6193cc22",
+        "map_msgs/srv/ProjectedMapsInfo.srv": "36ed05e73a2ace819d7fc55de6e3d838346607473a42598d61eea1747e82fee1",
+        "map_msgs/srv/SaveMap.srv": "dbb4dd145f38bbc6e0f2248bc143424daad9ca2f28a9ff6368f5939d7ee8ad35",
+        "map_msgs/srv/SetMapProjections.srv": "fc7e895a8bedc3b8747bdfae8680f1742453d0aadce0e65ca529ef330b7e3295",
+        "move_base_msgs/CHANGELOG.rst": "a1f839f1a404ad567b4469e4ad86ea4f624b217d03f1660b2cd1ca74aca439b8",
+        "move_base_msgs/CMakeLists.txt": "dc933e30accc42c99bf7e420a8ced8388d3d33a6d93c9a5e9eac1b8fbb644c2b",
+        "move_base_msgs/action/MoveBase.action": "79f30a0a2ad0dd6c815b9f893364516eb64a845c18673e0a73e9f4a9a59862de",
+        "move_base_msgs/msg/RecoveryStatus.msg": "d3e328f7bdca631b2552235c6b145d4dacb3a8b34678df6b82ca39f1b22556df",
+        "move_base_msgs/package.xml": "844a0890fea03415f132ccc0b70f98cc38ee2c59b791ee94f150e17b9a3ee91c"
+      },
+      "original": {
+        "sha256": "a20ff64d1927ebe079181c8affec47078c24d697d16b012bc324595ed0811fc8",
+        "size": 2637,
+        "url": "https://deb.debian.org/debian/pool/main/r/ros-navigation-msgs/ros-navigation-msgs_1.14.2.orig.tar.gz"
+      },
+      "originalCopyright": "debian/navigation_msgs.copyright",
+      "package": "ros-navigation-msgs",
+      "packaging": {
+        "sha256": "a7b0780174ad548775227ba1c4b06648a84cd5a0b9dac0f0ff9eb3b5763ea82a",
+        "size": 3700,
+        "url": "https://deb.debian.org/debian/pool/main/r/ros-navigation-msgs/ros-navigation-msgs_1.14.2-1.debian.tar.xz"
+      },
+      "recordSHA256": "8dab9139a2dd6b259611bb1ce1a2cd7fcb8378ad5b7bdbcc6a8c86fe3c1c317b",
+      "version": "1.14.2-1"
+    },
+    "pcl_msgs": {
+      "copyrightSourceFieldDiffers": false,
+      "identicalSourceFiles": {
+        "CHANGELOG.rst": "3ede0e6c2419c931e20481b12c28cfbc72386b3cc905fbb8ec4790caa7861dc2",
+        "CMakeLists.txt": "f1e43430f22d59551268797cc68440f189ccdee1fad6715602f7fe3560e70e37",
+        "README.md": "8eff3b37dca30b266565785d34a17a014fb75bc8bc67739fbe41448dfbca7b7f",
+        "msg/ModelCoefficients.msg": "ebea01d885458ca4ae28a631130c10bff2266929a85209691a0776f0c38c145b",
+        "msg/PointIndices.msg": "6b3895afc069597ef07e405debd999bac79fb56d018bea1a08943494a52f92f2",
+        "msg/PolygonMesh.msg": "97eeefb6af82d4d46b0dd43d7b12111c7158bb0501e05795aeacb6881abc127e",
+        "msg/Vertices.msg": "71d83e95a0e6bb45a0a8538357020ccbdbb5af4e19b10ba9ec277aa043787931",
+        "package.xml": "5af0c234d61c98f557a0dfe32f9796e4253518aea186df8c125afde0924bf140",
+        "srv/UpdateFilename.srv": "7b9a8cbb088c12005fba92c7831e79022592ada31cd6cc2b336c32314b5a264c"
+      },
+      "original": {
+        "sha256": "da607cfbdccf2a3a8a8e68be1fe6aee997e8bd52eddfac0644fd720c5ef76314",
+        "size": 1674,
+        "url": "https://deb.debian.org/debian/pool/main/r/ros-pcl-msgs/ros-pcl-msgs_0.3.0.orig.tar.gz"
+      },
+      "originalCopyright": "debian/pcl_msgs.copyright",
+      "package": "ros-pcl-msgs",
+      "packaging": {
+        "sha256": "2562eba9426c0f0a6fb791cc42c2bd0ef86d6d09a23ee084e018e0a60981168a",
+        "size": 3116,
+        "url": "https://deb.debian.org/debian/pool/main/r/ros-pcl-msgs/ros-pcl-msgs_0.3.0-4.debian.tar.xz"
+      },
+      "recordSHA256": "66bb615e5781728b5b25078aca5529fe59043f6fafadbfb4c31b4f9dfe622129",
+      "version": "0.3.0-4"
+    },
+    "ros_comm_msgs": {
+      "copyrightSourceFieldDiffers": true,
+      "identicalSourceFiles": {
+        ".gitignore": "54c2eac10d7d0187b02c271ac7a3767bb3d365d562cfb8c1548efb4e84f7b2d5",
+        "rosgraph_msgs/CHANGELOG.rst": "e4e99f822d34d633811cd36c5201400ae898a4bdff71301d4a7f969c0b438477",
+        "rosgraph_msgs/CMakeLists.txt": "a1b666ed62bb40eba099c474e1327c90cc39df6ae78893bc72b0912a554efb57",
+        "rosgraph_msgs/msg/Clock.msg": "6360a2bdc11a3e69bc0561c6572584ddbee9b53d0d1cfe486b8b8cf89fbdfdb3",
+        "rosgraph_msgs/msg/Log.msg": "037f006c961ef2c400aaa8b74871df03a2ffa4860aa56656bdbd7dc7b04d1529",
+        "rosgraph_msgs/msg/TopicStatistics.msg": "7f1dc5f65e69abeaf18c8cb4705cfd693fd561c0a8290af836c550732efcab48",
+        "rosgraph_msgs/package.xml": "e5fc462a59acca371dbedcf97a303d5c9dfba10bd946053ecba09bef32cd94ab",
+        "std_srvs/CHANGELOG.rst": "ce5bdae5ad525a814f60a06d515bdd0509e240292fe3f1c19fdabfdf928dd2dd",
+        "std_srvs/CMakeLists.txt": "25b55289767365bb80e461483a632c1e9258a990efd1af660a84b0754fe063de",
+        "std_srvs/mainpage.dox": "ed3671393ba8d4590c0a36d5b32850e3b57e8d5cedf27ba712f39deab7a86297",
+        "std_srvs/package.xml": "2d3ff17d6fe7fc59e29d640ac00e6929043e2c05fdadf221472581e1b0dffe13",
+        "std_srvs/srv/Empty.srv": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+        "std_srvs/srv/SetBool.srv": "a36d99cd5f0467a58a5b06b1443e9ffc0fcb59977190def5ef677fd16f05a664",
+        "std_srvs/srv/Trigger.srv": "81e80d26771d0c0af8783938720c763cacc429e68d9d6b9c1f912474db0d8dca"
+      },
+      "original": {
+        "sha256": "c7534c9e225c5d2244e059779e686e86ab506121ee7020edb0c4600854e30640",
+        "size": 2556,
+        "url": "https://deb.debian.org/debian/pool/main/r/ros-ros-comm-msgs/ros-ros-comm-msgs_1.11.4.orig.tar.gz"
+      },
+      "originalCopyright": "debian/ros_comm_msgs.copyright",
+      "package": "ros-ros-comm-msgs",
+      "packaging": {
+        "sha256": "171b279fac46a1cf54ca4274e50b1f36b1109f41ed50f4ae424afa6736848b5f",
+        "size": 3756,
+        "url": "https://deb.debian.org/debian/pool/main/r/ros-ros-comm-msgs/ros-ros-comm-msgs_1.11.4-1.debian.tar.xz"
+      },
+      "recordSHA256": "fae117431c62e657593991ab6afe0bcdf6c7df1b991280f32d151fba52b79b1e",
+      "version": "1.11.4-1"
+    }
+  }
+}

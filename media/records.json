@@ -1,0 +1,912 @@
+{
+  "files": {
+    "share/qt_gui/resource/ros_org_vertical.png": {
+      "gitBlob": "48263c5d5eade7668b1cf70aa3473ddceb5dcc4a",
+      "group": "ros-mark",
+      "historyURL": "https://github.com/ros-o/qt_gui_core/blob/6bba8d2e344b0681fafa99327da70abda967c5e3/rosgui/icons/ros_org_vertical.png",
+      "sha256": "67c11eb10348a06a51d18c1a2758b54d01d05711ed5dfb2709e9d133f7cdb174",
+      "source": "qt_gui_core",
+      "sourceURL": "https://github.com/ros-o/qt_gui_core/blob/fa7fb9b6e5d4056f7bbe60f07482172353e6bd02/qt_gui/resource/ros_org_vertical.png",
+      "use": "about-dialog"
+    },
+    "share/rqt_controller_manager/resource/cm_icon.png": {
+      "gitBlob": "50972fe7cbb38191d87d7d00b009ea43a39c3f4a",
+      "group": "controller-bsd",
+      "historyURL": "https://github.com/ros-o/ros_control/blob/1d16edf65b4a5eb4672fc424eaac6de2e835fd9d/rqt_controller_manager/resource/cm_icon.png",
+      "sha256": "0340ac292596f87d7f667a56c725a157db353a8d6481b37f620810d23e84a446",
+      "source": "ros_control",
+      "sourceURL": "https://github.com/ros-o/ros_control/blob/633c3746a9b109056658b862ff7d765cc85ec9da/rqt_controller_manager/resource/cm_icon.png",
+      "use": "runtime"
+    },
+    "share/rqt_controller_manager/resource/led_green.png": {
+      "gitBlob": "055538f481c90cabbd83a17532a70dd7fc090c59",
+      "group": "controller-bsd",
+      "historyURL": "https://github.com/ros-o/ros_control/blob/1d16edf65b4a5eb4672fc424eaac6de2e835fd9d/rqt_controller_manager/resource/led_green.png",
+      "sha256": "41e6db36cc09811d7e8e500181c265addcf44b5034c342863faf275a5fac366d",
+      "source": "ros_control",
+      "sourceURL": "https://github.com/ros-o/ros_control/blob/633c3746a9b109056658b862ff7d765cc85ec9da/rqt_controller_manager/resource/led_green.png",
+      "use": "runtime"
+    },
+    "share/rqt_controller_manager/resource/led_off.png": {
+      "gitBlob": "793b0fb61adb66ad2c3fe277724c847a98ac0642",
+      "group": "controller-bsd",
+      "historyURL": "https://github.com/ros-o/ros_control/blob/1d16edf65b4a5eb4672fc424eaac6de2e835fd9d/rqt_controller_manager/resource/led_off.png",
+      "sha256": "f6151ed73e2363a637f19155c121b347cd079617a09b1e333641f3fa39b893dd",
+      "source": "ros_control",
+      "sourceURL": "https://github.com/ros-o/ros_control/blob/633c3746a9b109056658b862ff7d765cc85ec9da/rqt_controller_manager/resource/led_off.png",
+      "use": "runtime"
+    },
+    "share/rqt_controller_manager/resource/led_red.png": {
+      "gitBlob": "07b48711cb0327c53064c3096a1b6fb1cf64821a",
+      "group": "controller-bsd",
+      "historyURL": "https://github.com/ros-o/ros_control/blob/1d16edf65b4a5eb4672fc424eaac6de2e835fd9d/rqt_controller_manager/resource/led_red.png",
+      "sha256": "7b350b43add7380718bb54c2937a319a84d6c64a5b7aa7c715f05efd2a1212a5",
+      "source": "ros_control",
+      "sourceURL": "https://github.com/ros-o/ros_control/blob/633c3746a9b109056658b862ff7d765cc85ec9da/rqt_controller_manager/resource/led_red.png",
+      "use": "runtime"
+    },
+    "share/rqt_gui/resource/rqt.png": {
+      "gitBlob": "9c43f36f8d51d132c7c6d3a14a7aee17a9b24c35",
+      "group": "application-icon",
+      "historyURL": "https://github.com/ros-o/rqt/blob/3c50288729195a91648d1cd7107d5b553db8b120/rqt_gui/resource/rqt.png",
+      "sha256": "5e692b0507e19de1da971a52f6435e70b6d1d59504ea4d7866692131323caf81",
+      "source": "rqt",
+      "sourceURL": "https://github.com/ros-o/rqt/blob/b60614458bbfe94e2b5239f14e4536386000e6d0/rqt_gui/resource/rqt.png",
+      "use": "runtime"
+    },
+    "share/rqt_robot_dashboard/images/bg-green.svg": {
+      "gitBlob": "b3c9d90b466c3476be50b326d91d1db91c43b18e",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/images/svg/bg-green.svg",
+      "sha256": "ed947caf191cad24647e653eec98eeedeedcf181c4c3b54830d49291203d2ff7",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/bg-green.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/bg-grey.svg": {
+      "gitBlob": "bd0a79bff58eb382ce728ab65e39314f4a01b369",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/images/svg/bg-grey.svg",
+      "sha256": "6971af430c2e4b85d5ac06dca586b7dbfeb40932dd838e2890fcc198eb407a5d",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/bg-grey.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/bg-light_grey.svg": {
+      "gitBlob": "3e6944d0af2ccfcf564652786243c80070cc429d",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/images/bg-light_grey.svg",
+      "sha256": "24406a9ca00919c955cec062a8d698a147882bbe189cb871a5097cc03faa7275",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/bg-light_grey.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/bg-lt-grey.svg": {
+      "gitBlob": "08984b2b925131b55f5331c8274f6dd78fbefd8b",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/images/svg/bg-lt-grey.svg",
+      "sha256": "f5a2aeb120fe08cf334f2302a921c88cd7a7dca8937fcbe04de465b9b8cacd8b",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/bg-lt-grey.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/bg-orange.svg": {
+      "gitBlob": "1e74313e1baf0725b92eb78d4e4fec608cbccec2",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/c861417974a7cbfb866be721a8b03d9990ced53c/package.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/c861417974a7cbfb866be721a8b03d9990ced53c/images/bg-orange.svg",
+      "sha256": "5dd5a275c9c99e9198e8eae38ae1671ff79db0ce6f468752beec7254803f41d0",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/bg-orange.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/bg-red.svg": {
+      "gitBlob": "793ec24f3d44b20f30d7887a348915234357f02f",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/images/svg/bg-red.svg",
+      "sha256": "7be6903579f643dfbc4fb30881c65f70aa25657d0cde8df3d61715aa7a9655c5",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/bg-red.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/bg-yellow.svg": {
+      "gitBlob": "29523d298b4449ea26ae3ee3349476e3eb897381",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/images/svg/bg-yellow.svg",
+      "sha256": "855f7369aa5f8cf3031c49d295212ac6259e803ceb7f266cf8a86febac36b290",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/bg-yellow.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-0.svg": {
+      "gitBlob": "4127eab9de06e1c94d18dba31b2e024d2d8eeb3f",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/images/svg/ic-battery-0.svg",
+      "sha256": "1181f8a308f462bbcd8d4370c7d71a5b1c4a1f8c45a0f83509e86794d9c7beb8",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-0.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-100-green.svg": {
+      "gitBlob": "cae465e13d95a9499ee8c65be6065e2bb47d8087",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/75ae784e20c908a294fd0ac42fba4821b2ae7fa2/package.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/75ae784e20c908a294fd0ac42fba4821b2ae7fa2/images/ic-battery-100-green.svg",
+      "sha256": "1acce732ba6176ccb218d51d30b6f8a1e54fdd2a4e28c4866469400891b1b100",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-100-green.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-100.svg": {
+      "gitBlob": "865c5d9fe26293bebd66758ff1ce947bf72ca71d",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/16f62fc0bdbc39fae5ff11b83eb4febc8a73dcdd/package.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/16f62fc0bdbc39fae5ff11b83eb4febc8a73dcdd/images/ic-battery-100.svg",
+      "sha256": "ce4e1f216d7448a50da209eeacb0e4a10cb86ff77bbf7611421109b31f1fe3af",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-100.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-20.svg": {
+      "gitBlob": "46d2f92314597461e265728ad0e0e64104fda1f1",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/images/svg/ic-battery-20.svg",
+      "sha256": "150b5f7196734aa22d064e1b34bbf61cbb8d70f371ccd613bf8aa6900ac9d15c",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-20.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-40.svg": {
+      "gitBlob": "07649e5c6713c1521148891ee02d3c4851855cf8",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/images/svg/ic-battery-40.svg",
+      "sha256": "4f6d9b6175f3974b04db37b2a5683f8936d848869ad0a20c517634c0029b730a",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-40.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-60-green.svg": {
+      "gitBlob": "cb519f83508c027d7942cc93dd048ff2b9747169",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/19cdc7bf88e4ed6c9addbd17e3feb0d218c867df/package.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/19cdc7bf88e4ed6c9addbd17e3feb0d218c867df/images/ic-battery-60-green.svg",
+      "sha256": "aa8af806216a760f1271da4a1ac44fa9e0eb118058b1819cc18053305f37d7f6",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-60-green.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-60.svg": {
+      "gitBlob": "172c0c348cadc5f2eb24a54d4356b462c3b04354",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/images/svg/ic-battery-60.svg",
+      "sha256": "f0e709c06dafecef3221f8f9d0f3ab9655db0717dbf1b1e226bed8b17e332452",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-60.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-80-green.svg": {
+      "gitBlob": "6ced1bfb93c48ce8854f40d31b90d637e245e107",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/75ae784e20c908a294fd0ac42fba4821b2ae7fa2/package.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/75ae784e20c908a294fd0ac42fba4821b2ae7fa2/images/ic-battery-80-green.svg",
+      "sha256": "852d699b9a7bb035ae8fb5f9f6bdaf3c472d5edbb7b8fe5ebfc06c8809c90d5c",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-80-green.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-80.svg": {
+      "gitBlob": "ab0f038f34f6791c851a45374d08b36349beff8f",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/images/svg/ic-battery-80.svg",
+      "sha256": "d627ca2dc06c6578de61ab8abae17e423d4c10947cc67a557b19f744d6322e26",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-80.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-charge-0.svg": {
+      "gitBlob": "d4b514c450690304fba96efc3265ccaf1eba5cf6",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/images/svg/ic-battery-charge-0.svg",
+      "sha256": "934ec33ef3e0e04d6c3cc8823a3a0f3424678c9cefe87fb245e82ba7f425df28",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-charge-0.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-charge-100-green.svg": {
+      "gitBlob": "f54c0b7261dd88d7f50cfff5fa8852ca3a3c33eb",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/0b917e10bf6c2350b3c9dd934adc7fcc34a2e8fb/package.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/0b917e10bf6c2350b3c9dd934adc7fcc34a2e8fb/images/ic-battery-charge-100-green.svg",
+      "sha256": "3b2597548decc63856587c3c6a279f6a94b5f43320ec8fa3647ef5fc39bb5ab2",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-charge-100-green.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-charge-100.svg": {
+      "gitBlob": "c75c222d19c56cb50de83667a1bdc1814c698181",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/images/svg/ic-battery-charge-100.svg",
+      "sha256": "1bc77a491a3f0afe108f7efe20e79faeb5f12f4e0e6ab1331e50341758e53909",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-charge-100.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-charge-20.svg": {
+      "gitBlob": "817c89991208bf50b1fb8f1d2e836f01c62fd39c",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/images/svg/ic-battery-charge-20.svg",
+      "sha256": "92d8effc62e4576ebcb7fafeaeb0d9af90aa80011062b6662628fbce549183cb",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-charge-20.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-charge-40.svg": {
+      "gitBlob": "76008312943973fe05ef8423745b5f8553567aef",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/images/svg/ic-battery-charge-40.svg",
+      "sha256": "417fbea8f6e2f710704ded4c2a91641d099a48853baee4bc5a0b5936cd3d1201",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-charge-40.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-charge-60-green.svg": {
+      "gitBlob": "2c6b5286f8aeb2e90d4bfbe0834343a967a47375",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/0b917e10bf6c2350b3c9dd934adc7fcc34a2e8fb/package.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/0b917e10bf6c2350b3c9dd934adc7fcc34a2e8fb/images/ic-battery-charge-60-green.svg",
+      "sha256": "8259eb695a90f466cb841b9d8e98bed3c22f768ce65ee50de88b7062edb28620",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-charge-60-green.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-charge-60.svg": {
+      "gitBlob": "cb8f73052133f161eb99f89ee43917696774c07a",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/images/svg/ic-battery-charge-60.svg",
+      "sha256": "f65ff46e627822381415cb77b3c672690e7a7aba33a42a225469c6e78046e11f",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-charge-60.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-charge-80-green.svg": {
+      "gitBlob": "fffaa95373a7f5e355517048ff91120dad2a7701",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/0b917e10bf6c2350b3c9dd934adc7fcc34a2e8fb/package.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/0b917e10bf6c2350b3c9dd934adc7fcc34a2e8fb/images/ic-battery-charge-80-green.svg",
+      "sha256": "9346045b3cc0f9524fe5d4248164e8bd0e37c492e3e10a21ac68ca7eb14ff091",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-charge-80-green.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-battery-charge-80.svg": {
+      "gitBlob": "3407fa7c4d1669543db65921c8f25b21a45a2f25",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/675071b3135393c9b5832c6545ff1662f57852ac/images/svg/ic-battery-charge-80.svg",
+      "sha256": "92c7ad442af5b6e8e84fa76ed8c4b6b3fc9ea43f2d10122bb750749e720bbf91",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-battery-charge-80.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-breaker.svg": {
+      "gitBlob": "06dc158bcc2f2db6fdb3de2d67cbb84b483e6430",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/ee9ed31bdad4504db6921b2da008bfbc95982397/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/ee9ed31bdad4504db6921b2da008bfbc95982397/images/ic-breaker.svg",
+      "sha256": "78b3b45ae1bc8d02c07f6066da15ae62ead16c8668ae4c89dbc952fa2a9e0e6b",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-breaker.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-breaker1.svg": {
+      "gitBlob": "fd18c72f50d04e07cbc259eb634c44ead3dd79de",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/ee9ed31bdad4504db6921b2da008bfbc95982397/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/ee9ed31bdad4504db6921b2da008bfbc95982397/images/ic-breaker1.svg",
+      "sha256": "db43d6a57c8cb948caafd6edd124d873f5134860a2caf280d7bb94d6765891f2",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-breaker1.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-breaker2.svg": {
+      "gitBlob": "7f35e4add583889db77df5e6b1f95b1e303d6c86",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/images/ic-tb-breaker2.svg",
+      "sha256": "4c82a50d7880f4e3ff2228d5c66f317f19cbd955312a41a0654b7ed8115f2f5e",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-breaker2.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-breaker3.svg": {
+      "gitBlob": "c57cf78d3cb5d3f41009ce79dce61bb981937ed1",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/images/ic-tb-breaker3.svg",
+      "sha256": "6e1f36aafbfd114619cc67c4651b60f99fd8e8d9a3d4e704509b7bad61ac0b25",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-breaker3.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-console.svg": {
+      "gitBlob": "553ef7eec2cb48e0427b7fba6be7de00a840274f",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/f15a5c41b24839e23831d25b8e272e2c01e2b907/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/f15a5c41b24839e23831d25b8e272e2c01e2b907/images/svg/ic-console.svg",
+      "sha256": "08627ce52572e6e2574849a09265406c21b6bbc1d6cea63a73701d8530e12cef",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-console.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-diagnostics.svg": {
+      "gitBlob": "91c0544574db8d7aa6cf8dbfbec75da46476e934",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/images/ic-diagnostics.svg",
+      "sha256": "3e5d4a8355eb92b1f9cc8f75b92edab650ac864781063020f5a12f8187bb2e5d",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-diagnostics.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-led.svg": {
+      "gitBlob": "1f159f8c3f0b0b56a1c3bb37fb422c727312dda0",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/c861417974a7cbfb866be721a8b03d9990ced53c/package.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/c861417974a7cbfb866be721a8b03d9990ced53c/images/ic-led.svg",
+      "sha256": "2190333438f6c2d75f9ccefa3be0eb8794d621aa23e39f30054cbe42ec40cb65",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-led.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-missing-icon.svg": {
+      "gitBlob": "00464ae4ba229203c1f2f97af51bfcf779705596",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/fcd15569a81321c3ad355bd5dcbd1ea8dc85608f/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/fcd15569a81321c3ad355bd5dcbd1ea8dc85608f/images/ic-missing-icon.svg",
+      "sha256": "8ee8a1c6da5e9735f4f1660152f790d274260a6c0693f10487d1fe192bafb376",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-missing-icon.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-motors.svg": {
+      "gitBlob": "a529f128fe09174899cb4cd7da265b9325123af8",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/images/ic-motors.svg",
+      "sha256": "cd3f0143bbc74c35857683f0fd0a66178945966d4e55c1f317fc93bff27808bb",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-motors.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-navigation.svg": {
+      "gitBlob": "9d718bbf850f709fbbd88ab64e5ad1715770f016",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/ee9ed31bdad4504db6921b2da008bfbc95982397/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/ee9ed31bdad4504db6921b2da008bfbc95982397/images/ic-navigation.svg",
+      "sha256": "27166711a351754986ce03134cf0c104e78ab9d83861ac5edaefa2ab63065de5",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-navigation.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-runstop-off.svg": {
+      "gitBlob": "85d98b09d8415322abf11ed30cf0d4a4474d990d",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/images/ic-runstop-off.svg",
+      "sha256": "1049b16b3aae3ed3505b025fe14961834f4a2f9e14536579f75610018bf47529",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-runstop-off.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-runstop-on.svg": {
+      "gitBlob": "ef3f28d96db6195d6971fe4656d30688334f0664",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/images/ic-runstop-on.svg",
+      "sha256": "02ce168c0277b7c1e75565cb2ca00f45d1d4fda7d923c272669794dec4a528bb",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-runstop-on.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-sensor.svg": {
+      "gitBlob": "1baaae10dc77b3260f3c0e580f9544a9b54dcbc8",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/images/ic-tb-sensor.svg",
+      "sha256": "d3c0b4bd675d175bf1c0c074dcc0bd93487d5efefa4479a8bcae192918007d69",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-sensor.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-steering-wheel.svg": {
+      "gitBlob": "23b8b31ef6338fdf98073753e3085f3654141f8a",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/steering_wheel.svg",
+      "sha256": "222da1a84397c87b9c4eeacb0e36a7e289fdea78013e089964802088c20b7e3e",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-steering-wheel.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-wireless-runstop-off.svg": {
+      "gitBlob": "e47d9fb9929bed3da3e339f9fa0a33bf2695e8db",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/images/ic-wireless-runstop-off.svg",
+      "sha256": "2803e2ffaf4d66ed2ef04e93057742f8b9be3c803d3df539129f0b4530120ec8",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-wireless-runstop-off.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-wireless-runstop-on.svg": {
+      "gitBlob": "e56763c0c248dd37c9debb2d5e8034971ad42e54",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/images/ic-wireless-runstop-on.svg",
+      "sha256": "f7f7646819740409cc8849aebbdb467893329c115d89cb0655ee4b1f3b7e6499",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-wireless-runstop-on.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ic-wrench.svg": {
+      "gitBlob": "ceae8a277b5cc1fe3e06cd8357fa34859960ef51",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/wrench.svg",
+      "sha256": "8cb59374eb3bfae8d87a2bc854b32443f771c0e3eac3e04fdcac0680e55f9f7d",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ic-wrench.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/battery-0.png": {
+      "gitBlob": "c3f5df5a27ec0bebad2666f3e27c8a3b71691a7f",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/battery-0.png",
+      "sha256": "c72ebcd327f968d37df03cfed5e980db721ebb8689c0a9982db955dbaf9a2a9f",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/battery-0.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/battery-100.png": {
+      "gitBlob": "92ac05a3f09cf60d44ff67cc05777f2a8c41bb7a",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/battery-100.png",
+      "sha256": "5ccba88178126093b618f62d6b1cd93aeddc9a7518d678273eef13ae37caee4d",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/battery-100.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/battery-20.png": {
+      "gitBlob": "b0777cc5858e1187bb509c4d6ae99fc0335fa9d1",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/battery-20.png",
+      "sha256": "b044895bf57cbe6d1a996e056ae4682fc068dd1d925d066c1a12d9e65deb345b",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/battery-20.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/battery-40.png": {
+      "gitBlob": "7d7f8627ac24fd42677b80fed2da854db01e1b07",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/battery-40.png",
+      "sha256": "e5c973c92e12b51082c193904c61b564258c5eca8bb7eb4309f48cee3157a7d6",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/battery-40.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/battery-60.png": {
+      "gitBlob": "40a85a6e0c70e7369902feecfe6b4301e64f6c24",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/battery-60.png",
+      "sha256": "9424ed498a2ee19a01c30ddbe7f316c267db5b071b3861c0d2fe7579deba589d",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/battery-60.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/battery-80.png": {
+      "gitBlob": "be75d2dfa136434416420cc4dd918719976808bd",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/battery-80.png",
+      "sha256": "01d054ee10c394972e381f088e9fb4af5cd8607c04263d8456d016f063573f26",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/battery-80.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/battery-charge-0.png": {
+      "gitBlob": "03eac4b4fd3a48e58d363eca03afaf5f3046cb5d",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/battery-charge-0.png",
+      "sha256": "ea1d0a6e639f94496ff365b2f6f01fd6c426a14829372b487c7f768f38aa7dcf",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/battery-charge-0.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/battery-charge-100.png": {
+      "gitBlob": "291294103cd3df7c6916766a05c2abd3943ff6b2",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/battery-charge-100.png",
+      "sha256": "b90571e5fa313230dc60505d3132fd3b7fd6ff2b3dfb818202ccd6cbd6eefdf4",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/battery-charge-100.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/battery-charge-20.png": {
+      "gitBlob": "4b109074f2162d5f02acdf6392cf7b839ea44dc7",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/battery-charge-20.png",
+      "sha256": "190f728c55bb3c981527607083ccc2400c534b1fcb42de76b4ba139e28be3944",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/battery-charge-20.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/battery-charge-40.png": {
+      "gitBlob": "33780016ecc35a723c743f651236a2090b8600fd",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/battery-charge-40.png",
+      "sha256": "b1da8876c96efb21abf85648dfe3ca172704cff1ae3384e4393e03232418b1f8",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/battery-charge-40.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/battery-charge-60.png": {
+      "gitBlob": "e26eefef7a389d9a08e2ddf1ed814f1d55db18dd",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/battery-charge-60.png",
+      "sha256": "eb6e2a9974a1368874b14aac6be6bc0b232428f8d28b7c21b8e69d8716d5cbb5",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/battery-charge-60.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/battery-charge-80.png": {
+      "gitBlob": "204bdb5f7064ae39672ae11bf141454551321f39",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/battery-charge-80.png",
+      "sha256": "1254bf88c1d4f44870c9096128eaec51998ca9fbd992abfbd43ef958ea0e0a4c",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/battery-charge-80.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/check-overlay.png": {
+      "gitBlob": "9e4a3326275c3d63b7a459451eb9adedc4db3147",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/check-overlay.png",
+      "sha256": "87631395a63bd1cd15179812783d83781f027e8434586506dcd261e8fe60e554",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/check-overlay.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/console-click.png": {
+      "gitBlob": "1f375943ac98a86d2be8bd5471628e8cbc398a15",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/console-click.png",
+      "sha256": "fb607bc90d7d1c98541e9db8d3bea2e99c21bedff9efb17de9cb9365b0761886",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/console-click.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/console.png": {
+      "gitBlob": "3e9ec5bf94bab67cddafee6e144efe44d43cab8d",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/console.png",
+      "sha256": "2a60f0d8b90e24dc12b99a9322459bafa1e924b77b23b3c7f564cfdb745e2b56",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/console.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/diagnostics-click.png": {
+      "gitBlob": "ed18323d3fe3b3c01a245036f2fe860de90d7ecc",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/diagnostics-click.png",
+      "sha256": "4da1cd8dc140761dbf4d3a32dd0885ad1a4a907b781ffe8bda42540e75837ea0",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/diagnostics-click.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/diagnostics.png": {
+      "gitBlob": "59d3280ec264048e3ae205e0a06d0e971f87971a",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/diagnostics.png",
+      "sha256": "c8b9e21a5520c89527598468e35ff570a628409c689839cf43583caa0a11a71f",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/diagnostics.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/err-overlay.png": {
+      "gitBlob": "36837d2ea4994e20d72c3ebfb8c16b18d38c5ad4",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/err-overlay.png",
+      "sha256": "c696b7e8fa98d183e91770e6c1d571ab5dd7cc6131bbb4411da0ba8be9a3ff45",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/err-overlay.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/mode-click.png": {
+      "gitBlob": "700d11aada51e1af38d7ed80f0709bfe10cb2f25",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/mode-click.png",
+      "sha256": "2816ee280642a6cf3b71ae3af590b4510220cb840e5a801042c109f1cf933294",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/mode-click.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/mode.png": {
+      "gitBlob": "dd1b438e95a9b0a1daac18c2b0f55df591ae982a",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/mode.png",
+      "sha256": "6aeb1a235bb9e383fddd6c638a71405bccd0f6d0f3955cdebc256374495920af",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/mode.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/nav-click.png": {
+      "gitBlob": "935f91adc58172923c7c9589b52e5e0e01d7fbcc",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/nav-click.png",
+      "sha256": "a0ce9706e0e3304cbd3fceb29ea3623e61887a61096d3bd5f1ae2b723daca94d",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/nav-click.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/nav.png": {
+      "gitBlob": "d1c1cca7a3eb6b9cfd470cf908a5d09d898b64f6",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/nav.png",
+      "sha256": "7599c042abb2853a926747d43ad151f0ff5a80d7b6d5da58cf826b64008606c7",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/nav.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/play-overlay.png": {
+      "gitBlob": "6c63e3883c6a0c5c34391b0c4173fb0a790f9bce",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/play-overlay.png",
+      "sha256": "2d5e17c74ef4be6dad116d48c46eac81f95c1f3c7d20afb320dc2818fd5b0934",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/play-overlay.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/stale-overlay.png": {
+      "gitBlob": "810b1169a660bfb78491668dc9029779ce9f376d",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/stale-overlay.png",
+      "sha256": "c9858c9892bf131050c4aa68f8b141ad0c96ab4b11c2287dbd91b7ed64700b79",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/stale-overlay.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/stop-overlay.png": {
+      "gitBlob": "c496c7bb9f9b0bd3b5862b5721c09c658e8393a0",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/stop-overlay.png",
+      "sha256": "672db3236ac1716e6e963a1d43c3ae7d3d81908530985f09858dbc3bf0e9e66c",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/stop-overlay.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/nonsvg/warn-overlay.png": {
+      "gitBlob": "53b5b5dabf6c1000a4ca2c69ea489428a7a379a0",
+      "group": "dashboard-import",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/e6a5144b175a24bb568e96a825ef681afbc0ea2e/images/warn-overlay.png",
+      "sha256": "6cd5cec35a8adb05072d32c619ccdbbcf2e9d55d84e07b3835971d744bf4b298",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/nonsvg/warn-overlay.png",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ol-check-badge.svg": {
+      "gitBlob": "0844d8d7d2cf697d5fbbfccd464808cf876be202",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/images/svg/ol-check-badge.svg",
+      "sha256": "1b6dcd32043953e38c140ae1cdc0d7ecee0d453dee1bea8108305d927fcd738d",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ol-check-badge.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ol-click.svg": {
+      "gitBlob": "bc61c656c7ade084778bbd7923d5fe94be8b69fa",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/images/ol-click.svg",
+      "sha256": "d67f4fe9066a86627cdb6a17c4d3fc80dd34842978abe60034b3428e8a01f90e",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ol-click.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ol-err-badge.svg": {
+      "gitBlob": "39cac35cff36854ad262e9da102a73330bc26f06",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/121cd1cc864a5f051fada0bc681b811c543ecbd3/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/121cd1cc864a5f051fada0bc681b811c543ecbd3/images/svg/ol-err-badge.svg",
+      "sha256": "c2a6bd4b79633d6b789816ff30d8cd75d882a58b7b8a6b8d2b2cb85b1350ee92",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ol-err-badge.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ol-play-badge.svg": {
+      "gitBlob": "e294c811c80de576b7c61f1ce87df8cfe59837b6",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/images/svg/ol-play-badge.svg",
+      "sha256": "21dbcc2752e2559907ab0c6235f9d1eab7e7bc4d2b6ca46bedeb5fe1d96b5a6e",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ol-play-badge.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ol-shine.svg": {
+      "gitBlob": "046818205c4c327bdd2966c90344b3889871c25c",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/b036bd63cfbeb3aec153ee573c64d95abcd5056d/images/ol-shine.svg",
+      "sha256": "2c5d45d8517c8af1ccca8be3ff25f6f1078056c9119d0b7f4cab75d97599d4f9",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ol-shine.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ol-stale-badge.svg": {
+      "gitBlob": "15b5af353f76e596b132e532e5f2794372aebf70",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/images/svg/ol-stale-badge.svg",
+      "sha256": "51588409e2ae3ab6d5de0ce5656c161dc027d7c25ee88a6fd72091f091945831",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ol-stale-badge.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ol-stale-battery.svg": {
+      "gitBlob": "a6a98ebec0b016ab13e0f2b2399f17709147388e",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/d6890ba7f40aa76f603b5496ffe26f9a8db92bf0/package.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/d6890ba7f40aa76f603b5496ffe26f9a8db92bf0/images/ol-stale-battery.svg",
+      "sha256": "0b60709f18b2e9be718579481be2399427599ed98f5448520ce0835edaabbc3d",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ol-stale-battery.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ol-stale_overlay.svg": {
+      "gitBlob": "04374648503b0c411f97ddce41569f39429336a9",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/images/svg/ol-stale_overlay.svg",
+      "sha256": "4746b73eb149d38b63475f565c44dbbeb01a879ed93a4eac77c6eb0691eb9c63",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ol-stale_overlay.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ol-stop-badge.svg": {
+      "gitBlob": "01967b679ee3f170cef8f3929d0d695fd1f2d761",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/69d4e15e6e15e504e9c71435c9fa17e75d9399e0/images/svg/ol-stop-badge.svg",
+      "sha256": "8044ec87dfd0d5fdd935a278f88e09d2615708bd977b711f4f7564d4bb954ab7",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ol-stop-badge.svg",
+      "use": "widget-resource"
+    },
+    "share/rqt_robot_dashboard/images/ol-warn-badge.svg": {
+      "gitBlob": "4d73407b08e2294678ed6f4b9f0c2a6b50ba5c97",
+      "group": "dashboard-package",
+      "historicalDeclaration": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/121cd1cc864a5f051fada0bc681b811c543ecbd3/manifest.xml",
+      "historyURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/121cd1cc864a5f051fada0bc681b811c543ecbd3/images/svg/ol-warn-badge.svg",
+      "sha256": "a6be14665638897972f9fbf4a3d680cfc5172b50786819d9bb9867934f561c51",
+      "source": "rqt_robot_dashboard",
+      "sourceURL": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/images/ol-warn-badge.svg",
+      "use": "widget-resource"
+    },
+    "share/rviz/ogre_media/models/rviz_cone.mesh": {
+      "gitBlob": "06eb20477563d1b509df9df3eed5ae5c098da87e",
+      "group": "rviz-graphics",
+      "historyURL": "https://github.com/ros-visualization/rviz/blob/2cf0b247e81b82899b2616bee9008356b5ab0f62/ogre_media/models/rviz_cone.mesh",
+      "sha256": "ee9b572977ca54992edc0d5969d5ff15fe29f2615e4dc92d324bd3f2e8275115",
+      "source": "rviz",
+      "sourceURL": "https://github.com/ros-visualization/rviz/blob/c4964de840d97b1377456a2054662551816b0a54/ogre_media/models/rviz_cone.mesh",
+      "use": "runtime"
+    },
+    "share/rviz/ogre_media/models/rviz_cube.mesh": {
+      "gitBlob": "032e6791dacdbd47ee7e4078744bbfeb262288f4",
+      "group": "rviz-graphics",
+      "historyURL": "https://github.com/ros-visualization/rviz/blob/d4cf95b05dcc6a1a87991f0a76259eb67731570f/ogre_media/models/rviz_cube.mesh",
+      "sha256": "ea8d5f91d83f6ee57d720ea083d3a5686cbf74fe41929cc803bfeb6c3466b3bc",
+      "source": "rviz",
+      "sourceURL": "https://github.com/ros-visualization/rviz/blob/c4964de840d97b1377456a2054662551816b0a54/ogre_media/models/rviz_cube.mesh",
+      "use": "runtime"
+    },
+    "share/rviz/ogre_media/models/rviz_cylinder.mesh": {
+      "gitBlob": "d34034edd642016b216a10468c83a766c44cdc1d",
+      "group": "rviz-graphics",
+      "historyURL": "https://github.com/ros-visualization/rviz/blob/2cf0b247e81b82899b2616bee9008356b5ab0f62/ogre_media/models/rviz_cylinder.mesh",
+      "sha256": "de2740070431324a73eac022e7dba7ac005d04e77c648786e4d675ee58b723b6",
+      "source": "rviz",
+      "sourceURL": "https://github.com/ros-visualization/rviz/blob/c4964de840d97b1377456a2054662551816b0a54/ogre_media/models/rviz_cylinder.mesh",
+      "use": "runtime"
+    },
+    "share/rviz/ogre_media/models/rviz_sphere.mesh": {
+      "gitBlob": "117a32cc352d525e3ac4e4daade42a8162dd13bc",
+      "group": "rviz-graphics",
+      "historyURL": "https://github.com/ros-visualization/rviz/blob/d4cf95b05dcc6a1a87991f0a76259eb67731570f/ogre_media/models/rviz_sphere.mesh",
+      "sha256": "c5633591adaf25ba06c7faae47b63167f159e9dd8916c86cd1b7cedd17f79624",
+      "source": "rviz",
+      "sourceURL": "https://github.com/ros-visualization/rviz/blob/c4964de840d97b1377456a2054662551816b0a54/ogre_media/models/rviz_sphere.mesh",
+      "use": "runtime"
+    }
+  },
+  "packages": {
+    "qt_gui_core": {
+      "consumer": "https://github.com/ros-o/qt_gui_core/blob/fa7fb9b6e5d4056f7bbe60f07482172353e6bd02/qt_gui/src/qt_gui/about_handler.py",
+      "consumerSHA256": "034052e643071e208aefd2c7752a47a19f394ea724a65fcc3b75c3ac27ccf76a",
+      "manifest": "https://github.com/ros-o/qt_gui_core/blob/fa7fb9b6e5d4056f7bbe60f07482172353e6bd02/qt_gui/package.xml",
+      "manifestSHA256": "15e3b0d7cb900bde0d256dadb3d22fa9df5dbcbe6a7e9c66f19e8fe452d0d7d4",
+      "package": "qt_gui"
+    },
+    "ros_control": {
+      "consumer": "https://github.com/ros-o/ros_control/blob/633c3746a9b109056658b862ff7d765cc85ec9da/rqt_controller_manager/plugin.xml",
+      "consumerSHA256": "60944ff46d8419b334efcd20ac2fed2c46000395810d02cefbda12eb9a85ef64",
+      "manifest": "https://github.com/ros-o/ros_control/blob/633c3746a9b109056658b862ff7d765cc85ec9da/rqt_controller_manager/package.xml",
+      "manifestSHA256": "32b569f83b9cc1523d792095bc8bf3a56017a8057113f9773382268036859e0b",
+      "package": "rqt_controller_manager"
+    },
+    "rqt": {
+      "consumer": "https://github.com/ros-o/rqt/blob/b60614458bbfe94e2b5239f14e4536386000e6d0/rqt_gui/src/rqt_gui/main.py",
+      "consumerSHA256": "8fd79d1a6d6d49ce78806bdb994cc526b83b1882dc16d8ab136be3a02ca4ae0c",
+      "manifest": "https://github.com/ros-o/rqt/blob/b60614458bbfe94e2b5239f14e4536386000e6d0/rqt_gui/package.xml",
+      "manifestSHA256": "50d0f290987fa635c7ea169a9248aeee5536f5323e67e92b537a1850c38b4d45",
+      "package": "rqt_gui"
+    },
+    "rqt_robot_dashboard": {
+      "consumer": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/src/rqt_robot_dashboard/util.py",
+      "consumerSHA256": "2959f76347edced94911fff7034688b2c63deee250678d68bc5a4a089d9b42f8",
+      "manifest": "https://github.com/ros-visualization/rqt_robot_dashboard/blob/5c15781848b70a408fd364f430b8211aab379376/package.xml",
+      "manifestSHA256": "24f3683985e35d3193e1b0194db74b0bfbdb588e3a2f362ea0cb1251a706729e",
+      "package": "rqt_robot_dashboard"
+    },
+    "rviz": {
+      "consumer": "https://github.com/ros-visualization/rviz/blob/c4964de840d97b1377456a2054662551816b0a54/src/rviz/ogre_helpers/shape.cpp",
+      "consumerSHA256": "2140ec4c6de68f880f8e5882a63bccb000fec1552179ef79d9e4313a4387fbf2",
+      "manifest": "https://github.com/ros-visualization/rviz/blob/c4964de840d97b1377456a2054662551816b0a54/package.xml",
+      "manifestSHA256": "7aa33530c3e729575b7338e09725a4a1ff86a99a17b308613054b09a3cd9df11",
+      "package": "rviz"
+    }
+  },
+  "schema": "noetic.media.v1"
+}

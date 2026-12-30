@@ -1,0 +1,11 @@
+{
+  "declarationOnly": [
+    "message_generation",
+    "message_runtime",
+    "navigation_msgs",
+    "pcl_msgs",
+    "ros_comm_msgs"
+  ],
+  "gazebo": "57171765e95dcb3c40478160c8d37e1379fff821ef4bc55ee3bac9d0987a9b84",
+  "ros": "c68af9267f08145c336157af8ecffafde96bc9eb55df12ff641790930ab7890a"
+}

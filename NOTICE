@@ -1,0 +1,121 @@
+ROS 1 Noetic and Gazebo Classic for Ubuntu 24.04
+
+XGroundControl build scripts and integration changes are distributed under
+LicenseRef-XGC-NonCommercial-1.0. See LICENSE. Upstream projects retain
+their own copyrights and licenses. The integration license does not change
+the rights for ROS, Gazebo, their dependencies or their data.
+
+The ROS source inventory lists the exact revisions in .xgc2/build-inputs.json.
+The Gazebo submodule contains its own license, notices and source lock.
+The package includes source-specific notices, declarations and copies of
+available license texts in /usr/share/doc/xgc-ros-noetic. See notices.json
+for repositories that supply declarations without separate license texts.
+
+The Gazebo runtime data is limited to reviewed headless resources. This
+package does not include the original proprietary fonts or the full GUI
+and examples collection. Font resources use the system DejaVu package.
+GeographicLib model data is excluded. See geodata.md for separate setup.
+
+Supplementary ROS notices
+
+Original manifests and matching distribution notices are preserved as
+separate records. A BSD declaration alone does not specify a clause count.
+The installed copyright file includes source-specific media notices, the
+Lisp Lesser GPL preamble and the GNU Lesser GPL version 2.1 text.
+
+URDF parser compatibility
+
+The URDF parser is built from urdfdom_py 1.2.1 at
+https://github.com/ros/urdf_parser_py/tree/9c8ab87a9c7457bd9e9851ff86c78ada161c9e7e
+Its complete upstream license text and author records are retained.
+The local integration adapts the build to catkin and adds ROS 1 parameter
+and command line access. The upstream parser and test suite remain covered
+by their original terms.
+
+The integration supplies independent registration packages for
+the media_export and rosbag_migration_rule discovery keys. They contain
+no implementation or data from the previous packages. Qt bindings are
+declared directly. The two desktop launch paths omit the upstream logos.
+
+ROS Noetic runtime compatibility
+
+The staging script adapts two Python modules to Python 3.12. Their original
+BSD terms and copyright headers are retained in each installed module.
+
+joint_state_publisher
+Copyright (c) 2010, Willow Garage, Inc.
+https://github.com/ros/joint_state_publisher/blob/ccb4446b9092e7f6d7956d7058d17745df7f8475/joint_state_publisher/src/joint_state_publisher/__init__.py
+The update loop uses dict.items() for positive position increments.
+
+rosmsg
+Copyright (c) 2009, Willow Garage, Inc.
+https://github.com/ros-o/ros_comm/blob/f8560543dbc456c3f1b39d7c016011985c207490/tools/rosmsg/src/rosmsg/__init__.py
+The YAML mapping constructor uses collections.abc.Hashable.
+
+The Python 2 mavftpfuse utility is omitted. The upstream inputs are unchanged.
+
+joint_state_publisher/src/joint_state_publisher/__init__.py
+# Software License Agreement (BSD License)
+#
+# Copyright (c) 2010, Willow Garage, Inc.
+# All rights reserved.
+#
+# Redistribution and use in source and binary forms, with or without
+# modification, are permitted provided that the following conditions
+# are met:
+#
+#  * Redistributions of source code must retain the above copyright
+#    notice, this list of conditions and the following disclaimer.
+#  * Redistributions in binary form must reproduce the above
+#    copyright notice, this list of conditions and the following
+#    disclaimer in the documentation and/or other materials provided
+#    with the distribution.
+#  * Neither the name of Willow Garage, Inc. nor the names of its
+#    contributors may be used to endorse or promote products derived
+#    from this software without specific prior written permission.
+#
+# THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+# "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+# LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+# FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+# COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+# INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+# BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+# LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+# CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+# LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+# ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+# POSSIBILITY OF SUCH DAMAGE.
+
+tools/rosmsg/src/rosmsg/__init__.py
+# Software License Agreement (BSD License)
+#
+# Copyright (c) 2009, Willow Garage, Inc.
+# All rights reserved.
+#
+# Redistribution and use in source and binary forms, with or without
+# modification, are permitted provided that the following conditions
+# are met:
+#
+#  * Redistributions of source code must retain the above copyright
+#    notice, this list of conditions and the following disclaimer.
+#  * Redistributions in binary form must reproduce the above
+#    copyright notice, this list of conditions and the following
+#    disclaimer in the documentation and/or other materials provided
+#    with the distribution.
+#  * Neither the name of Willow Garage, Inc. nor the names of its
+#    contributors may be used to endorse or promote products derived
+#    from this software without specific prior written permission.
+#
+# THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+# "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+# LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+# FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+# COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+# INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+# BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+# LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+# CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+# LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+# ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+# POSSIBILITY OF SUCH DAMAGE.

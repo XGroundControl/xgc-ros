@@ -1,0 +1,339 @@
+ROS Noetic package license declarations
+
+The packages below declare BSD in their upstream package manifests. The original manifests preserve the author and maintainer fields. Those roles do not establish copyright ownership.
+
+The ROS manifest specifications list BSD as a license name. The declaration alone does not distinguish a clause count. The records below preserve the original declarations and additional distribution notices separately.
+
+Manifest format 1  https://github.com/ros-infrastructure/rep/blob/11ca24a41f31480dfb9562ba99f2a5b93d3ebda5/rep-0127.rst#L295-L312
+
+Manifest format 2  https://github.com/ros-infrastructure/rep/blob/11ca24a41f31480dfb9562ba99f2a5b93d3ebda5/rep-0140.rst#L338-L355
+
+Manifest format 3  https://github.com/ros-infrastructure/rep/blob/11ca24a41f31480dfb9562ba99f2a5b93d3ebda5/rep-0149.rst#L465-L482
+
+message_generation 0.4.1
+<license>BSD</license>
+https://github.com/ros/message_generation/blob/6dd393ba9c6a398784da4039c162fc9186f19796/package.xml
+Original manifest in ros/licenses/message_generation/9f282c7bc084cedd366618038f208c2cddc5421309c83a17281e7a98558601ea.xml
+
+message_runtime 0.4.13
+<license>BSD</license>
+https://github.com/ros/message_runtime/blob/ebd0e5fc1b66f69c8301dfef55b31ceed83c1e15/package.xml
+Original manifest in ros/licenses/message_runtime/6aa8c9d0ee690112118d8cb4b037cbae1826d2e5eb61118617bf594b4d26a57c.xml
+
+map_msgs 1.14.2
+<license>BSD</license>
+https://github.com/ros-planning/navigation_msgs/blob/18fc8567a6ff86ca3b48370c610b2300c3f561f2/map_msgs/package.xml
+Original manifest in ros/licenses/navigation_msgs/c131ef8baba1e43734b8bd231617337a884bf94131d0227325fca07812dc3dec.xml
+
+move_base_msgs 1.14.2
+<license>BSD</license>
+https://github.com/ros-planning/navigation_msgs/blob/18fc8567a6ff86ca3b48370c610b2300c3f561f2/move_base_msgs/package.xml
+Original manifest in ros/licenses/navigation_msgs/844a0890fea03415f132ccc0b70f98cc38ee2c59b791ee94f150e17b9a3ee91c.xml
+
+pcl_msgs 0.3.0
+<license>BSD</license>
+https://github.com/ros-perception/pcl_msgs/blob/ddcc8e14729f0b3b2dca21c4be463fe65fa72c65/package.xml
+Original manifest in ros/licenses/pcl_msgs/5af0c234d61c98f557a0dfe32f9796e4253518aea186df8c125afde0924bf140.xml
+
+rosgraph_msgs 1.11.4
+<license>BSD</license>
+https://github.com/ros/ros_comm_msgs/blob/2475ee81a55297a8e8007fea4d5bffaad36a2401/rosgraph_msgs/package.xml
+Original manifest in ros/licenses/ros_comm_msgs/e5fc462a59acca371dbedcf97a303d5c9dfba10bd946053ecba09bef32cd94ab.xml
+
+std_srvs 1.11.4
+<license>BSD</license>
+https://github.com/ros/ros_comm_msgs/blob/2475ee81a55297a8e8007fea4d5bffaad36a2401/std_srvs/package.xml
+Original manifest in ros/licenses/ros_comm_msgs/2d3ff17d6fe7fc59e29d640ac00e6929043e2c05fdadf221472581e1b0dffe13.xml
+
+Supplementary Debian copyright records
+
+The five Debian original source archives below match all files in the corresponding pinned source trees. These are distribution records. They do not replace the authors’ own declarations. The entries for Debian packaging apply to those packaging files only.
+
+The navigation record distinguishes map_msgs from the other files. The ros-ros-comm-msgs copyright header names ros/common_msgs. Its watch file refers to ros/ros_comm_msgs, and all 14 source files match the locked ros_comm_msgs tree. Both original records are preserved.
+
+ros-message-generation 0.4.1-6
+https://deb.debian.org/debian/pool/main/r/ros-message-generation/ros-message-generation_0.4.1-6.debian.tar.xz
+
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: message_generation
+Upstream-Contact: Dirk Thomas <dthomas@osrfoundation.org>
+Source: https://github.com/ros/message_generation
+
+Files: *
+Copyright: 2011-2015 Willow Garage, Inc.
+License: BSD-3-clause
+
+License: BSD-3-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  * Redistributions in binary form must reproduce the above
+    copyright notice, this list of conditions and the following
+    disclaimer in the documentation and/or other materials provided
+    with the distribution.
+  * Neither the name of Willow Garage, Inc. nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+Files: debian/*
+Copyright: 2015, Thomas Moulard <thomas.moulard@gmail.com>,
+                 Jochen Sprickerhof <jspricke@debian.org>,
+           	 Leopold Palomo-Avellaneda <leo@alaxarxa.net>
+License: BSD-3-clause
+
+ros-message-runtime 0.4.13-6
+https://deb.debian.org/debian/pool/main/r/ros-message-runtime/ros-message-runtime_0.4.13-6.debian.tar.xz
+
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: message_runtime
+Upstream-Contact: Dirk Thomas <dthomas@osrfoundation.org>
+Source: https://github.com/ros/message_runtime
+
+Files: *
+Copyright: 2011-2015 Willow Garage, Inc.
+License: BSD-3-clause
+
+License: BSD-3-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  * Redistributions in binary form must reproduce the above
+    copyright notice, this list of conditions and the following
+    disclaimer in the documentation and/or other materials provided
+    with the distribution.
+  * Neither the name of Willow Garage, Inc. nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+Files: debian/*
+Copyright: 2015, Thomas Moulard <thomas.moulard@gmail.com>,
+                 Jochen Sprickerhof <jspricke@debian.org>,
+           	 Leopold Palomo-Avellaneda <leo@alaxarxa.net>
+License: BSD-3-clause
+
+ros-navigation-msgs 1.14.2-1
+https://deb.debian.org/debian/pool/main/r/ros-navigation-msgs/ros-navigation-msgs_1.14.2-1.debian.tar.xz
+
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: navigation_msgs
+Upstream-Contact: Michael Ferguson <mferguson@fetchrobotics.com>
+Source: https://github.com/ros-planning/navigation_msgs
+
+Files: *
+Copyright: 2009 Willow Garage, Inc.
+License: BSD-3-clause
+
+Files: map_msgs/*
+Copyright: 2013 Stéphane Magnenat <stephane@magnenat.net>
+License: BSD-2-clause
+Comment: Derived from https://github.com/ethz-asl/map_msgs
+         Written whilst at ETH Zürich, Autonomous Systems Lab
+
+Files: debian/*
+Copyright: 2015, Thomas Moulard <thomas.moulard@gmail.com>,
+                 Jochen Sprickerhof <jspricke@debian.org>,
+           	 Leopold Palomo-Avellaneda <leo@alaxarxa.net>
+License: BSD-2-clause
+
+License: BSD-3-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  * Redistributions in binary form must reproduce the above
+    copyright notice, this list of conditions and the following
+    disclaimer in the documentation and/or other materials provided
+    with the distribution.
+  * Neither the name of Willow Garage, Inc. nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+License: BSD-2-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  * Redistributions in binary form must reproduce the above
+    copyright notice, this list of conditions and the following
+    disclaimer in the documentation and/or other materials provided
+    with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+ros-pcl-msgs 0.3.0-4
+https://deb.debian.org/debian/pool/main/r/ros-pcl-msgs/ros-pcl-msgs_0.3.0-4.debian.tar.xz
+
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: pcl_msgs
+Upstream-Contact: Paul Bovbel <paul@bovbel.com>,
+                  Bill Morris <bill@neautomation.com>
+Source: https://github.com/ros-perception/pcl_msgs
+
+Files: *
+Copyright: 2011-2012 Willow Garage, Inc.
+License: BSD-3-clause
+
+License: BSD-3-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  * Redistributions in binary form must reproduce the above
+    copyright notice, this list of conditions and the following
+    disclaimer in the documentation and/or other materials provided
+    with the distribution.
+  * Neither the name of Willow Garage, Inc. nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+Files: debian/*
+Copyright: 2015, Thomas Moulard <thomas.moulard@gmail.com>,
+                 Jochen Sprickerhof <jspricke@debian.org>,
+           	 Leopold Palomo-Avellaneda <leo@alaxarxa.net>
+License: BSD-2-clause
+
+License: BSD-2-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  * Redistributions in binary form must reproduce the above
+    copyright notice, this list of conditions and the following
+    disclaimer in the documentation and/or other materials provided
+    with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+ros-ros-comm-msgs 1.11.4-1
+https://deb.debian.org/debian/pool/main/r/ros-ros-comm-msgs/ros-ros-comm-msgs_1.11.4-1.debian.tar.xz
+
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: comm_msgs
+Upstream-Contact: Tully Foote <tfoote@osrfoundation.org>
+Source: https://github.com/ros/common_msgs
+
+Files: *
+Copyright: 2008, Willow Garage, Inc.
+License: BSD-3-clause
+
+License: BSD-3-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  * Redistributions in binary form must reproduce the above
+    copyright notice, this list of conditions and the following
+    disclaimer in the documentation and/or other materials provided
+    with the distribution.
+  * Neither the name of Willow Garage, Inc. nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+Files: debian/*
+Copyright: 2015, Thomas Moulard <thomas.moulard@gmail.com>,
+                 Jochen Sprickerhof <jspricke@debian.org>,
+           	 Leopold Palomo-Avellaneda <leo@alaxarxa.net>
+License: BSD-3-clause

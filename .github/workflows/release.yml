@@ -1,0 +1,34 @@
+name: release
+on:
+  workflow_dispatch:
+    inputs:
+      expected_version:
+        required: true
+        type: string
+      expected_source_sha:
+        required: true
+        type: string
+      prepare_action:
+        type: choice
+        options: [release, compatibility-verify]
+        default: release
+      apt_overlay_url:
+        type: string
+        default: ''
+      dependency_set_digest:
+        type: string
+        default: ''
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  noble:
+    uses: ./.github/workflows/build.yml
+    with:
+      source: ${{ inputs.expected_source_sha }}
+      version: ${{ inputs.expected_version }}
+      mode: ${{ inputs.prepare_action }}
+      XGC2_APT_OVERLAY_URL: ${{ inputs.apt_overlay_url }}
+      digest: ${{ inputs.dependency_set_digest }}

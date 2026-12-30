@@ -1,0 +1,3 @@
+[submodule "gazebo"]
+	path = gazebo
+	url = https://github.com/XGroundControl/xgc-gazebo.git

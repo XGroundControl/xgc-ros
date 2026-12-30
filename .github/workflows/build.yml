@@ -1,0 +1,85 @@
+name: Build and verify Noble
+on:
+  workflow_call:
+    inputs:
+      source:
+        type: string
+        required: true
+      mode:
+        type: string
+        required: true
+      version:
+        type: string
+        default: ''
+      XGC2_APT_OVERLAY_URL:
+        type: string
+        default: ''
+      digest:
+        type: string
+        default: ''
+permissions:
+  contents: read
+jobs:
+  index:
+    name: Verify the Ubuntu index and both platform manifests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Inspect both Linux images with the pinned Skopeo client
+        env:
+          INSPECTOR: quay.io/skopeo/stable@sha256:a5032a59f55ac82e2b5c9e9a8223a5249a31e82ae51f74d63ff356ccbed1adee
+        run: bash scripts/check-base.sh
+  deb:
+    needs: index
+    name: Noble deb (${{ matrix.architecture }})
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - architecture: amd64
+            runner: ubuntu-24.04
+          - architecture: arm64
+            runner: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          submodules: false
+          persist-credentials: false
+      - name: Verify and fetch the exact Gazebo source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD:gazebo)" = a706bc021f1d775214e264d2584063384da2b4b3
+          test "$(git config -f .gitmodules --get submodule.gazebo.url)" = https://github.com/XGroundControl/xgc-gazebo.git
+          test "$(git config -f .gitmodules --get submodule.gazebo.path)" = gazebo
+          test "$(git config -f .gitmodules --list | wc -l)" = 2
+          git -c protocol.allow=never -c protocol.https.allow=always -c http.followRedirects=false submodule update --init --depth 1 --checkout -- gazebo
+          test "$(git rev-parse HEAD:gazebo)" = "$(git -C gazebo rev-parse HEAD)"
+          python3 -IB tests/contracts.py
+          python3 -IB gazebo/tests/check.py
+      - name: Build, cold install, verify and record the candidate
+        env:
+          TARGET_ARCH: ${{ matrix.architecture }}
+          XGC2_EXPECTED_SOURCE_SHA: ${{ inputs.source }}
+          XGC2_EXPECTED_VERSION: ${{ inputs.version }}
+          XGC2_PREPARE_ACTION: ${{ inputs.mode }}
+          XGC2_APT_OVERLAY_URL: ${{ inputs.XGC2_APT_OVERLAY_URL }}
+          XGC2_DEPENDENCY_SET_DIGEST: ${{ inputs.digest }}
+        run: .xgc2/scripts/build.sh
+      - name: Hand off the verified package and its manifest
+        if: (inputs.mode == 'release' || inputs.mode == 'compatibility-verify') && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        with:
+          name: xgc-ros-noetic-${{ matrix.architecture }}
+          path: |
+            debs/*.deb
+            .ci/build-manifests/*.json
+          if-no-files-found: error
+          include-hidden-files: true
+          compression-level: 0
+          retention-days: 14

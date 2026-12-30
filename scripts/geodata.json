@@ -1,0 +1,52 @@
+{
+  "models": {
+    "geoids": {
+      "files": {
+        "geoids/egm96-5.pgm": {
+          "sha256": "c4b25a03ec5845cec4778a54b580aeda676363f2205a89137e8677b2337af3ec",
+          "size": 18671448
+        },
+        "geoids/egm96-5.pgm.aux.xml": {
+          "sha256": "b434797ece859f8af9c37e1f11bc150ea6fc6e5115c1c6281e1acf5b4219d90c",
+          "size": 1080
+        },
+        "geoids/egm96-5.wld": {
+          "sha256": "0b4f5fa8fc8edc9bbfc18c67d2b2de1bd884542cbccec9b5c6f57cb7bd2895be",
+          "size": 50
+        }
+      },
+      "name": "egm96-5",
+      "upstream": "https://downloads.sourceforge.net/project/geographiclib/geoids-distrib/egm96-5.tar.bz2?use_mirror=autoselect"
+    },
+    "gravity": {
+      "files": {
+        "gravity/egm96.egm": {
+          "sha256": "cdf0896bb34c1f8ad7ea1c4126cf949fe5069ad9df17c2a66cf3d81da096970e",
+          "size": 753
+        },
+        "gravity/egm96.egm.cof": {
+          "sha256": "fd427a88a944e2df46d3a3e1aefdb17a68e892e3decdf1382f3ca14de9b6f2ae",
+          "size": 2085160
+        }
+      },
+      "name": "egm96",
+      "upstream": "https://downloads.sourceforge.net/project/geographiclib/gravity-distrib/egm96.tar.bz2?use_mirror=autoselect"
+    },
+    "magnetic": {
+      "files": {
+        "magnetic/emm2015.wmm": {
+          "sha256": "590e2c81734e1232b3ef5ca94da3727de86b9f3ea55714960114a3439e996992",
+          "size": 843
+        },
+        "magnetic/emm2015.wmm.cof": {
+          "sha256": "1e49167561e5b25bf290b89bd95671ef2b4ee788d2e864fdcc695c4a8b11ff30",
+          "size": 4297112
+        }
+      },
+      "name": "emm2015",
+      "upstream": "https://downloads.sourceforge.net/project/geographiclib/magnetic-distrib/emm2015.tar.bz2?use_mirror=autoselect"
+    }
+  },
+  "redistribution": "unverified",
+  "schema": 1
+}

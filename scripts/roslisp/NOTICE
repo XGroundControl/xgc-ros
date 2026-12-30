@@ -1,0 +1,28 @@
+S-XML 3 and S-XML-RPC 7 for roslisp 1.9.25
+
+Sources
+https://github.com/ros/roslisp/tree/bf35424b9be97417236237145b7c5c2b33783b5e
+The package carries the original ASDF definitions and all 15 Lisp sources in
+/opt/ros/noetic/share/roslisp/{s-xml,s-xml-rpc}. See ros-assets/LLGPL_NOTICE
+for each file's original grant, copyright and source URL. The sources and
+their notices remain unchanged. The package omits tests, samples outside
+src, documentation, Makefiles and change logs from these two libraries.
+
+Terms
+The 17 files name the Franz Lisp Lesser General Public License preamble.
+The preamble specifies GNU LGPL version 2.1 and takes precedence on conflict.
+The SPDX expression for these terms is LGPL-2.1-only WITH LLGPL.
+The exception applies to these Lisp libraries. It does not relicense XML
+data, the surrounding BSD-licensed client or other packages. The integration
+license adds no restrictions to these third-party files.
+
+The two following texts are verbatim copies from SPDX License List Data
+v3.26.0. See https://spdx.org/licenses/LLGPL.html and
+https://spdx.org/licenses/LGPL-2.1-only.html. The SPDX cross-reference is
+http://opensource.franz.com/preamble.html, as in the upstream file headers.
+The inventory records the exact source revisions and file digests.
+
+Runtime
+ASDF loads both libraries from source. SBCL supplies sb-bsd-sockets.
+The two validators, the AllegroServe adapter and the PURI macro are
+additional sources outside the default ASDF systems.

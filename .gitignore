@@ -1,0 +1,17 @@
+/src/
+/build/
+/build_isolated/
+/devel/
+/devel_isolated/
+/install/
+/install_isolated/
+/log/
+/.venv/
+/.ros/
+/.colcon/
+/dist/
+__pycache__/
+*.pyc
+/debs/
+/.ci/build-manifests/
+/pinned.repos

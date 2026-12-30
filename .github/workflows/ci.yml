@@ -1,0 +1,19 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  noble:
+    uses: ./.github/workflows/build.yml
+    with:
+      source: ${{ github.sha }}
+      mode: ${{ github.event_name == 'push' && 'release' || 'check' }}
