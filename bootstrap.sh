@@ -142,7 +142,6 @@ case "${1:-package}" in
   ci-fetch)
     require_ubuntu
     python3 -B scripts/noetic-sources.py fetch --src src --online
-    ./gazebo/bootstrap.sh fetch
     ;;
   ci-build)
     require_ubuntu

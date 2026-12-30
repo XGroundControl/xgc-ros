@@ -32,8 +32,72 @@ jobs:
         env:
           INSPECTOR: quay.io/skopeo/stable@sha256:a5032a59f55ac82e2b5c9e9a8223a5249a31e82ae51f74d63ff356ccbed1adee
         run: bash scripts/check-base.sh
-  deb:
+  parts:
     needs: index
+    name: Noble component (${{ matrix.component }}, ${{ matrix.architecture }})
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - architecture: amd64
+            runner: ubuntu-24.04
+            component: ros
+          - architecture: amd64
+            runner: ubuntu-24.04
+            component: gazebo
+          - architecture: arm64
+            runner: ubuntu-24.04-arm
+            component: ros
+          - architecture: arm64
+            runner: ubuntu-24.04-arm
+            component: gazebo
+    outputs:
+      ros_amd64: ${{ steps.stage.outputs.ros_amd64 }}
+      gazebo_amd64: ${{ steps.stage.outputs.gazebo_amd64 }}
+      ros_arm64: ${{ steps.stage.outputs.ros_arm64 }}
+      gazebo_arm64: ${{ steps.stage.outputs.gazebo_arm64 }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          submodules: false
+          persist-credentials: false
+      - name: Verify and fetch the exact Gazebo source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD:gazebo)" = a706bc021f1d775214e264d2584063384da2b4b3
+          test "$(git config -f .gitmodules --get submodule.gazebo.url)" = https://github.com/XGroundControl/xgc-gazebo.git
+          test "$(git config -f .gitmodules --get submodule.gazebo.path)" = gazebo
+          test "$(git config -f .gitmodules --list | wc -l)" = 2
+          git -c protocol.allow=never -c protocol.https.allow=always -c http.followRedirects=false submodule update --init --depth 1 --checkout -- gazebo
+          test "$(git rev-parse HEAD:gazebo)" = "$(git -C gazebo rev-parse HEAD)"
+          python3 -IB tests/contracts.py
+          python3 -IB gazebo/tests/check.py
+      - name: Build and inspect an isolated component
+        id: stage
+        env:
+          XGC_NOETIC_PART: ${{ matrix.component }}
+          TARGET_ARCH: ${{ matrix.architecture }}
+          XGC2_EXPECTED_SOURCE_SHA: ${{ inputs.source }}
+          XGC2_EXPECTED_VERSION: ${{ inputs.version }}
+          XGC2_PREPARE_ACTION: ${{ inputs.mode }}
+          XGC2_APT_OVERLAY_URL: ${{ inputs.XGC2_APT_OVERLAY_URL }}
+          XGC2_DEPENDENCY_SET_DIGEST: ${{ inputs.digest }}
+        run: .xgc2/scripts/build.sh
+      - name: Pass only the reviewed component to the native packaging job
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        with:
+          name: xgc-noetic-part-${{ matrix.component }}-${{ matrix.architecture }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/noetic-part/manifest.json
+            ${{ runner.temp }}/noetic-part/part.tar.zst
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+  deb:
+    needs: parts
     name: Noble deb (${{ matrix.architecture }})
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 340
@@ -62,8 +126,21 @@ jobs:
           test "$(git rev-parse HEAD:gazebo)" = "$(git -C gazebo rev-parse HEAD)"
           python3 -IB tests/contracts.py
           python3 -IB gazebo/tests/check.py
+      - name: Retrieve the approved ros component for this run
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: xgc-noetic-part-ros-${{ matrix.architecture }}-${{ github.run_id }}-${{ fromJSON(needs.parts.outputs[format('ros_{0}', matrix.architecture)]).attempt }}
+          path: ${{ runner.temp }}/noetic-input/ros
+      - name: Retrieve the approved gazebo component for this run
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: xgc-noetic-part-gazebo-${{ matrix.architecture }}-${{ github.run_id }}-${{ fromJSON(needs.parts.outputs[format('gazebo_{0}', matrix.architecture)]).attempt }}
+          path: ${{ runner.temp }}/noetic-input/gazebo
       - name: Build, cold install, verify and record the candidate
         env:
+          XGC_NOETIC_PART: join
+          XGC_ROS_RECEIPT: ${{ needs.parts.outputs[format('ros_{0}', matrix.architecture)] }}
+          XGC_GAZEBO_RECEIPT: ${{ needs.parts.outputs[format('gazebo_{0}', matrix.architecture)] }}
           TARGET_ARCH: ${{ matrix.architecture }}
           XGC2_EXPECTED_SOURCE_SHA: ${{ inputs.source }}
           XGC2_EXPECTED_VERSION: ${{ inputs.version }}

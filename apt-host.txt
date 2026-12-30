@@ -47,6 +47,7 @@ libbz2-dev
 libconsole-bridge-dev
 libcurl4-openssl-dev
 libeigen3-dev
+libfmt-dev
 libgl1-mesa-dev
 libglu1-mesa-dev
 libgpgme-dev

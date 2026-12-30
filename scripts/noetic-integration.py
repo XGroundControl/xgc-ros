@@ -59,6 +59,27 @@ catkin_package()
 """
 
 
+def system_rosfmt(text):
+    """Keep rosfmt9 and its catkin interface. Use the matching distro fmt SDK."""
+    require(hashlib.sha256(text.encode()).hexdigest() ==
+            "1cc36d499e334108d24b487d267adbdc0fd6f0e99c9666aec4c6cb7571d932d1",
+            "Review the updated rosfmt build rules")
+    start = text.index("# Get fmt from an official release")
+    end = text.index("if(CATKIN_ENABLE_TESTING)")
+    install = text.index("install(\n\tDIRECTORY include/rosfmt/")
+    return text[:start] + """find_package(fmt 9.1.0 EXACT CONFIG REQUIRED)
+catkin_package(
+    INCLUDE_DIRS include
+    CATKIN_DEPENDS roscpp rosconsole
+    LIBRARIES rosfmt9 fmt
+)
+add_library(rosfmt9 src/rosfmt.cpp)
+target_include_directories(rosfmt9 PUBLIC include ${catkin_INCLUDE_DIRS})
+target_link_libraries(rosfmt9 fmt::fmt ${catkin_LIBRARIES})
+
+""" + text[end:text.index("install(", end)] + text[install:]
+
+
 def changes(src, revisions):
     """Map file to (prior bytes or None, staged bytes, expected installation)."""
     require(revisions.get("urdfdom_py") == URDF, "Unexpected parser revision")
@@ -70,6 +91,10 @@ def changes(src, revisions):
         result[path] = (prior, transform(prior.decode()).encode(), installed)
     def new(path, contents, installed=None):
         result[path] = (None, contents.encode(), installed)
+
+    require(revisions.get("rosfmt") == "d39d897b47ed8c071f29186a529f55a83c9720ff",
+            "Unexpected rosfmt revision")
+    edit("rosfmt/CMakeLists.txt", None, system_rosfmt)
 
     for name, description in MARKERS.items():
         new(f"{name}/CMakeLists.txt", cmake(name))

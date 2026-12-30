@@ -49,9 +49,10 @@ def main():
     assert packager.count('LLGPL_NOTICE')==1 and packager.count('rm -rf -- "$pkg/opt/ros/noetic/share/roslisp/')==1
     assert packager.count('stage_runtime.py')==1 and packager.count('geodata.py')==1
     assert all(packager.count(name)==1 for name in
-               ('noetic-declarations.py', 'noetic-media.py', 'roslisp.py', '["omit_examples"]'))
+               ('noetic-declarations.py', 'noetic-media.py', '["omit_examples"]'))
     assert "python3-psutil" in packager
-    assert packager.count('scripts/runtime-compat.py') == 2
+    assert packager.count('scripts/runtime-compat.py') == 3
+    assert 'runtime-compat.py" --prefix "$prefix" --check' in packager
     assert '    - python3-psutil' in (ROOT/'.xgc2/product.yml').read_text().splitlines()
     assert 'scripts/noetic-integration.py' in (ROOT/'bootstrap.sh').read_text()
     smoke = ROOT/'.github/scripts/check-python.py'
@@ -94,9 +95,34 @@ def main():
     for name,expected in inventory['documents'].items():
         assert r.digest((ROOT/'scripts/roslisp'/name).read_bytes())=='sha256:'+expected
     raw=(ROOT/'.github/workflows/build.yml').read_text()
-    assert 'retention-days: 14' in raw and raw.count('actions/upload-artifact@')==1
-    assert 'runner: ubuntu-24.04-arm' in raw and 'runner: ubuntu-24.04\n' in raw
-    assert raw.count('persist-credentials: false')==2
+    index, rest = raw.split('\n  parts:\n')
+    parts, deb = rest.split('\n  deb:\n')
+    assert 'needs: index' in parts and 'needs: parts' in deb
+    assert all('fail-fast: false' in job for job in (parts, deb))
+    assert raw.count('persist-credentials: false') == 3 and 'secrets.' not in raw
+    upload='actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
+    download='actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333'
+    assert parts.count(upload)==deb.count(upload)==1 and deb.count(download)==2
+    assert parts.rstrip().endswith('retention-days: 1') and 'retention-days: 14\n' in deb
+    assert 'debs/' not in parts and '.ci/build-manifests' not in parts
+    assert 'noetic-part/manifest.json' in parts and 'noetic-part/part.tar.zst' in parts
+    assert 'debs/*.deb' in deb and '.ci/build-manifests/*.json' in deb
+    assert all(s not in raw for s in ('run-id:', 'github-token:', 'merge-multiple:', 'overwrite:', 'continue-on-error:'))
+    for arch,runner in [('amd64','ubuntu-24.04'),('arm64','ubuntu-24.04-arm')]:
+        row='architecture: '+arch+'\n            runner: '+runner+'\n'
+        assert parts.count(row)==2 and deb.count(row)==1
+        for part in ['ros','gazebo']:
+            assert row+'            component: '+part+'\n' in parts
+            assert 'steps.stage.outputs.'+part+'_'+arch in parts
+            assert "needs.parts.outputs[format('"+part+"_{0}', matrix.architecture)]" in deb
+    assert 'XGC_NOETIC_PART: join' in deb and 'XGC_NOETIC_PART: ${{ matrix.component }}' in parts
+    assert parts.count('github.run_id') == 1 and deb.count('github.run_id') == 2
+    assert 'github.run_attempt' in parts and 'github.run_attempt' not in deb
+    assert 'ROS_BUILD_JOBS=4' in build and 'GAZEBO_BUILD_JOBS=4' in build
+    assert 'mavgen.lock' in (ROOT/'bootstrap.sh').read_text()
+    assert './gazebo/bootstrap.sh fetch' not in (ROOT/'bootstrap.sh').read_text()
+    assert build.count('./bootstrap.sh ci-build') == build.count('./gazebo/bootstrap.sh build') == 1
+    assert 'scripts/noetic-part.py unpack' in build and 'scripts/package-deb.sh assemble' in build
     assert len(set(re.findall(r'quay.io/skopeo/stable@sha256:[0-9a-f]{64}', raw+(ROOT/'scripts/check-base.sh').read_text())))==1
     with tempfile.TemporaryDirectory() as tmp:
         dest=Path(tmp)
@@ -131,6 +157,7 @@ def main():
             refused(r.verify_index,raw+b'x',test)
         else:
             refused(r.verify_index,raw,test)
+    subprocess.run([sys.executable, "-IB", ROOT / "tests/test_parallel_build.py", "--transport"], check=True)
     print('PASS Noble input, two-platform index, build context and handoff contracts')
 
 

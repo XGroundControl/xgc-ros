@@ -40,6 +40,22 @@ class Profile(unittest.TestCase):
         for path, digest in data['originalFiles'].items():
             self.assertEqual(source['sha']((ROOT / 'declarations' / path).read_bytes()), digest)
 
+    def test_rosfmt_uses_system_sdk(self):
+        adapt = runpy.run_path(str(ROOT / 'scripts/noetic-integration.py'))['system_rosfmt']
+        with self.assertRaises(ValueError):
+            adapt('project(rosfmt)')
+        self.assertIn('libfmt-dev', (ROOT / 'apt-host.txt').read_text().splitlines())
+        self.assertIn('"libfmt-dev"', (ROOT / 'scripts/package-deb.sh').read_text())
+        if (ROOT / 'src').is_dir():
+            original = (ROOT / 'src/rosfmt/CMakeLists.txt').read_text()
+            adapted = adapt(original)
+            self.assertIn('find_package(fmt 9.1.0 EXACT CONFIG REQUIRED)', adapted)
+            self.assertIn('LIBRARIES rosfmt9 fmt', adapted)
+            self.assertNotIn('ExternalProject', adapted)
+            self.assertNotIn('https:', adapted)
+            with self.assertRaises(ValueError):
+                adapt(original + '\n')
+
     def test_closed_prefix(self):
         with tempfile.TemporaryDirectory() as tmp:
             prefix = Path(tmp).resolve()

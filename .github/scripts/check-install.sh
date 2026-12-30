@@ -12,7 +12,7 @@ test "$(dpkg-deb -f "${deb[0]}" Package)" = xgc-ros-noetic
 test "$(dpkg-deb -f "${deb[0]}" Version)" = "$XGC2_DEB_VERSION"
 test "$(dpkg-deb -f "${deb[0]}" Architecture)" = "$TARGET_ARCH"
 dpkg-deb -f "${deb[0]}" Depends | tr ',' '\n' > /tmp/depends
-for package in fonts-dejavu-core python3-netifaces python3-psutil python3-pycryptodome python3-setuptools sbcl; do
+for package in fonts-dejavu-core python3-netifaces python3-psutil python3-pycryptodome python3-setuptools sbcl libfmt-dev; do
   grep -Eq "^[[:space:]]*$package([[:space:]]|$)" /tmp/depends
 done
 apt-get install --no-install-recommends --no-remove -y "${deb[0]}"
@@ -96,3 +96,35 @@ kill -0 "$p"
 WORLD
 test -z "$(command -v gz ||:)"
 echo 'PASS Classic isolated to Noetic shell'
+
+# Verify the public headers after the clean runtime tests. The separate
+# compiler cache comes from the same empty Noble image and signed indexes.
+test "$(dpkg-query -W -f='${db:Status-Status}' libfmt-dev)" = installed
+test ! -e /opt/ros/noetic/include/fmt
+test -s /opt/ros/noetic/lib/librosfmt9.so
+mkdir -p /var/cache/apt/archives/sdk/partial
+apt-get -o Dir::Cache::archives=/var/cache/apt/archives/sdk install \
+  --no-install-recommends --no-remove -y g++ libboost-dev liblog4cxx-dev
+test -z "$(dpkg --audit)"
+apt-get check
+timeout -k 5s 90s bash -eo pipefail -s <<'CLIENT'
+source /opt/ros/noetic/setup.bash
+set -u
+test "$(rosversion -d)" = noetic
+readelf -d /opt/ros/noetic/lib/librosfmt9.so > /tmp/rosfmt.dynamic
+grep -Fq 'Shared library: [libfmt.so.9]' /tmp/rosfmt.dynamic
+cat > /tmp/format-client.cpp <<'CPP'
+#include <rosfmt/full.h>
+#include <string>
+
+int main() {
+  const std::string name = "Noetic";
+  if (rosfmt::format("{} {}", name, 9) != "Noetic 9") return 1;
+  return fmt::format("{}", 42) == "42" ? 0 : 2;
+}
+CPP
+g++ -std=c++17 -I/opt/ros/noetic/include /tmp/format-client.cpp \
+    -L/opt/ros/noetic/lib -lrosfmt9 -lfmt -o /tmp/format-client
+/tmp/format-client
+echo 'PASS installed rosfmt SDK and system fmt 9'
+CLIENT

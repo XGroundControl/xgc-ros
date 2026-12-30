@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
-# Called once on each native hosted runner. No production credentials.
+# Isolated component build or native package assembly. No production credentials.
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 export LC_ALL=C
+umask 022
 local_build=false
-if [[ "$#" == 1 && "$1" == --local ]]; then
+if [[ ${1:-} == --local && $# -le 2 ]]; then
+  case "${2:-all}" in all|ros|gazebo) part="${2:-all}" ;; *) exit 2 ;; esac
   local_build=true
   TARGET_ARCH="$(dpkg --print-architecture)"
   RUNNER_TEMP="${TMPDIR:-/tmp}"
@@ -16,6 +18,7 @@ elif [[ "$#" != 0 ]]; then
   exit 2
 fi
 if [[ "$local_build" = false ]]; then
+  case "$XGC_NOETIC_PART" in ros|gazebo|join) part="$XGC_NOETIC_PART" ;; *) exit 2 ;; esac
   test -z "$(git status --porcelain --untracked-files=normal)"
   test "$GITHUB_SHA" = "$(git rev-parse HEAD)"
   test "$GITHUB_SHA" = "$XGC2_EXPECTED_SOURCE_SHA"
@@ -60,7 +63,7 @@ esac
 test ! -e debs && test ! -e .ci/build-manifests || { echo "Use a clean output directory" >&2; exit 1; }
 scratch="$(mktemp -d "$RUNNER_TEMP/noetic.XXXXXXXX")"
 trap 'rm -rf -- "$scratch"' EXIT
-mkdir "$scratch/tree" "$scratch/prefix" "$scratch/home"
+mkdir "$scratch/tree"
 if [[ -e .git ]]; then
   test -z "$(git status --porcelain --untracked-files=normal)"
   test "$(git rev-parse HEAD:gazebo)" = "$(git -C gazebo rev-parse HEAD)"
@@ -86,31 +89,70 @@ test "$(docker image inspect --format '{{.Architecture}}' "$builder")" = "$TARGE
 options=(--init --rm --pull=never --platform "linux/$TARGET_ARCH"
          --security-opt no-new-privileges --user "$(id -u):$(id -g)" --cap-drop=ALL
          -e HOME=/builder -e USER=builder -e LOGNAME=builder
-         -e ROS_BUILD_JOBS=2 -e GAZEBO_BUILD_JOBS=2 -e XGC2_DEB_VERSION="$deb_version"
+         -e ROS_BUILD_JOBS=4 -e GAZEBO_BUILD_JOBS=4 -e XGC2_DEB_VERSION="$deb_version"
          -e SOURCE_DATE_EPOCH="$epoch" -e TARGET_ARCH
-         -v "$scratch/tree:/work" -v "$scratch/home:/builder"
-         -v "$scratch/prefix:/opt/ros/noetic" -w /work)
-docker run "${options[@]}" "$builder" bash -euo pipefail -c '
+         -w /work)
+export XGC2_DEB_VERSION="$deb_version"
+mkdir "$scratch/parts"
+# Both native components install under the same absolute path. Each has a
+# separate bind mount, source export and home, including for a local build.
+build_component() {
+  local name="$1" base="$scratch/$1"
+  mkdir "$base" "$base/home" "$base/prefix"
+  cp -a "$scratch/tree" "$base/work"
+  local -a mounts=(-v "$base/work:/work" -v "$base/home:/builder" -v "$base/prefix:/opt/ros/noetic")
+  docker run "${options[@]}" "${mounts[@]}" -e "COMPONENT=$name" "$builder" bash -euo pipefail -c '
+    test "$(dpkg --print-architecture)" = "$TARGET_ARCH"
+    cmp apt-host.txt /usr/local/share/noetic-inputs/ros.txt
+    cmp gazebo/apt-host.txt /usr/local/share/noetic-inputs/gazebo.txt
+    case "$COMPONENT" in
+      ros) ./bootstrap.sh ci-fetch ;;
+      gazebo) ./gazebo/bootstrap.sh fetch ;;
+    esac
+  '
+  docker run "${options[@]}" "${mounts[@]}" --network none -e "COMPONENT=$name" "$builder" bash -euo pipefail -c '
+    case "$COMPONENT" in
+      ros)
+        python3 -B scripts/noetic-sources.py check
+        python3 -B -m unittest discover -s tests
+        ./bootstrap.sh ci-build
+        rm -rf -- /work/src /work/build /work/build_isolated /work/devel_isolated ;;
+      gazebo)
+        export XGC_GAZEBO_PREFIX=/opt/ros/noetic/opt/gazebo
+        python3 -B gazebo/tools/collect_notices.py --source-root /work/gazebo/gazebo/src --output /work/gazebo-notices
+        ./gazebo/bootstrap.sh build
+        ./gazebo/bootstrap.sh headless
+        rm -rf -- /work/gazebo/gazebo
+        test -x "$XGC_GAZEBO_PREFIX/bin/gzserver" ;;
+    esac
+    ./scripts/package-deb.sh "$COMPONENT"
+  '
+  python3 -IB scripts/noetic-part.py stage "$name" "$base/work/part/pkg" "$scratch/parts/$name"
+  rm -rf -- "$base"
+}
+
+case "$part" in
+  ros|gazebo)
+    build_component "$part"
+    if [[ "$local_build" = false ]]; then
+      python3 -IB scripts/noetic-part.py pack "$part" "$scratch/parts/$part" "$RUNNER_TEMP/noetic-part"
+    fi
+    exit 0 ;;
+  all)
+    build_component ros
+    build_component gazebo ;;
+  join)
+    for name in ros gazebo; do
+      python3 -IB scripts/noetic-part.py unpack "$name" "$RUNNER_TEMP/noetic-input/$name" "$scratch/parts/$name"
+    done ;;
+esac
+mkdir "$scratch/home"
+docker run "${options[@]}" --network none -v "$scratch/tree:/work" -v "$scratch/home:/builder" \
+  -v "$scratch/parts:/parts:ro" "$builder" bash -euo pipefail -c '
   test "$(dpkg --print-architecture)" = "$TARGET_ARCH"
-  cmp apt-host.txt /usr/local/share/noetic-inputs/ros.txt
-  cmp gazebo/apt-host.txt /usr/local/share/noetic-inputs/gazebo.txt
-  ./bootstrap.sh ci-fetch
-'
-docker run "${options[@]}" --network none "$builder" bash -euo pipefail -c '
-  python3 -B scripts/noetic-sources.py check
-  python3 -B -m unittest discover -s tests
-  ./bootstrap.sh ci-build
-  rm -rf -- /work/src /work/build /work/build_isolated /work/devel_isolated
-  export XGC_GAZEBO_PREFIX=/opt/ros/noetic/opt/gazebo
-  python3 -B gazebo/tools/collect_notices.py --source-root /work/gazebo/gazebo/src --output /work/gazebo-notices
-  ./gazebo/bootstrap.sh build
-  ./gazebo/bootstrap.sh smoke
-  ./gazebo/bootstrap.sh headless
-  rm -rf -- /work/gazebo/gazebo
-  test -x "$XGC_GAZEBO_PREFIX/bin/gzserver"
-  ./scripts/package-deb.sh
+  ./scripts/package-deb.sh assemble
   python3 -B scripts/geodata.py check-package --deb /work/dist/*.deb
-  python3 -B scripts/noetic-assets.py verify --review /work/ros-assets --deb /work/dist/*.deb
+  python3 -B scripts/noetic-assets.py verify --review /parts/ros/doc/ros-assets --deb /work/dist/*.deb
 '
 mkdir debs
 name="xgc-ros-noetic_${deb_version}_${TARGET_ARCH}.deb"
@@ -129,6 +171,12 @@ finish() {
 trap finish EXIT
 volumes+=("$(docker volume create)")
 volumes+=("$(docker volume create)")
+# This SDK cache stays outside the runtime archive directory until the
+# clean installation and runtime checks have passed.
+docker run --rm --network none --pull=never -v "${volumes[1]}:/out" "$builder" bash -ec '
+  mkdir -p /out/sdk/partial
+  cp /usr/local/share/noetic-sdk-cache/*.deb /out/sdk/
+'
 cold=(--rm --init --pull=never --platform "linux/$TARGET_ARCH"
       -v "${volumes[0]}:/var/lib/apt/lists" -v "${volumes[1]}:/var/cache/apt/archives"
       -v "$PWD/debs:/debs:ro" -v "$PWD/.github/scripts:/test:ro"

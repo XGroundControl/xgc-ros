@@ -17,6 +17,20 @@ python3 -IB tests/contracts.py
 ./bootstrap.sh package
 ```
 
+For an isolated component check, run `.xgc2/scripts/build.sh --local ros`
+or `.xgc2/scripts/build.sh --local gazebo`. Each command tests and cleans
+its own prefix. Only the full build produces a Debian package.
+
+CI uses four independent native jobs. Each architecture builds ROS and
+Gazebo with up to four workers per job. Each component stages its licensed
+runtime subset and notices before upload. These compressed intermediate
+files expire after one day. Assembly accepts only the matching pair from
+successful jobs in the same workflow run, checked against producer digests,
+source revisions, build recipe, target architecture and job attempt.
+Retry failed jobs within the retention window. Start a new build if the
+inputs change or the parts expire. Final packages and manifests are kept
+for 14 days.
+
 The build checks the base image index and architecture, builds a toolchain
 from the locked recipe and fetches 102 ROS repositories and nine Gazebo
 archives. Compilation runs without network access. A separate container
@@ -32,7 +46,7 @@ replaces the older `xgc2-ros-noetic` package. Check the component list before
 changing an existing environment.
 
 ```sh
-deb="debs/xgc-ros-noetic_1.0.1-1~noble_$(dpkg --print-architecture).deb"
+deb="debs/xgc-ros-noetic_1.0.1-2~noble_$(dpkg --print-architecture).deb"
 dpkg-deb --info "$deb"
 sudo apt install "./$deb"
 source /opt/ros/noetic/setup.bash
