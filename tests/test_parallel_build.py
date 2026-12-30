@@ -16,6 +16,9 @@ SCRIPT = Path(__file__).resolve().parents[1] / "scripts/noetic-part.py"
 spec = importlib.util.spec_from_file_location("noetic_part", SCRIPT)
 part = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(part)
+assets_spec = importlib.util.spec_from_file_location("assets", SCRIPT.with_name("noetic-assets.py"))
+assets = importlib.util.module_from_spec(assets_spec)
+assets_spec.loader.exec_module(assets)
 
 
 class Parts(unittest.TestCase):
@@ -71,6 +74,74 @@ class Parts(unittest.TestCase):
                     {"profile": "headless", "triplet": "x86_64-linux-gnu"}))
                 (prefix / "bin/gzserver").touch(mode=0o755)
         (self.lock / "notices.json").write_bytes(part.encode(inventories))
+
+    def test_mavros_launch_alias(self):
+        prefix = self.root / "runtime"
+        alias = prefix / assets.APM_ALIAS
+        alias.parent.mkdir(parents=True)
+        original = alias.with_name("apm.launch")
+        sample = b"<launch/>"
+        original.write_bytes(sample)
+        alias.symlink_to("apm.launch")
+        with self.assertRaises(assets.s.Rejected):
+            assets.resource_consumer(prefix, alias)
+        with patch.object(assets, "APM_DIGEST", assets.s.sha(sample)):
+            self.assertEqual(assets.resource_consumer(prefix, alias), sample)
+            extra = alias.with_name("extra.launch")
+            extra.symlink_to("apm.launch")
+            with self.assertRaises(assets.s.Rejected):
+                assets.resource_consumer(prefix, extra)
+            for target in ("./apm.launch", "../launch/apm.launch", "/apm.launch", "extra.launch", "missing"):
+                alias.unlink()
+                alias.symlink_to(target)
+                with self.subTest(target=target), self.assertRaises(assets.s.Rejected):
+                    assets.resource_consumer(prefix, alias)
+            alias.unlink()
+            alias.symlink_to("apm.launch")
+            original.unlink()
+            with self.assertRaises(assets.s.Rejected):
+                assets.resource_consumer(prefix, alias)
+            copy = alias.with_name("copy")
+            copy.write_bytes(sample)
+            original.symlink_to("copy")
+            with self.assertRaises(assets.s.Rejected):
+                assets.resource_consumer(prefix, alias)
+            original.unlink()
+            original.hardlink_to(copy)
+            with self.assertRaises(assets.s.Rejected):
+                assets.resource_consumer(prefix, alias)
+            original.unlink()
+            original.write_bytes(sample)
+            launch = alias.parent
+            launch.rename(launch.with_name("redirected"))
+            launch.symlink_to("redirected")
+            with self.assertRaises(assets.s.Rejected):
+                assets.resource_consumer(prefix, alias)
+
+    def test_launch_remains_a_screened_consumer(self):
+        pkg = self.root / "pkg"
+        (pkg / "DEBIAN").mkdir(parents=True)
+        prefix = pkg / "opt/ros/noetic"
+        alias = prefix / assets.APM_ALIAS
+        alias.parent.mkdir(parents=True)
+        alias.symlink_to("apm.launch")
+        original = alias.with_name("apm.launch")
+        image = prefix / "share/test/omitted.png"
+        image.parent.mkdir()
+        image.write_bytes(b"marker")
+        original.write_bytes(b"<launch><!-- omitted.png --></launch>")
+        with patch.object(assets, "APM_DIGEST", assets.s.sha(original.read_bytes())), patch.object(
+                assets, "OMITTED", {"share/test/omitted.png": assets.s.sha(image.read_bytes())}):
+            with self.assertRaisesRegex(assets.s.Rejected, "reference to omitted"):
+                assets.omit_examples(pkg)
+            self.assertTrue(image.is_file())
+
+        # During a native build the verified MAVROS checkout is available.
+        checkout = SCRIPT.parents[1] / "src"
+        if checkout.is_dir():
+            upstream = checkout / "mavros/mavros/launch"
+            self.assertEqual(os.readlink(upstream / "apm2.launch"), "apm.launch")
+            self.assertEqual(assets.s.sha((upstream / "apm.launch").read_bytes()), assets.APM_DIGEST)
 
     def test_source_and_attempt(self):
         first = part.identity("ros", "1")

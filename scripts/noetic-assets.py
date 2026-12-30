@@ -188,6 +188,29 @@ def read_review(directory):
     return d
 
 
+# The pinned MAVROS tree installs this launch name as a relative Git symlink.
+APM_ALIAS = "share/mavros/launch/apm2.launch"
+APM_DIGEST = "0faacd8e36c281e225cca1f467f19b673718be7fb5424ad591831160fcd6ac84"
+
+
+def resource_consumer(prefix, file):
+    rel = file.relative_to(prefix).as_posix()
+    if rel == APM_ALIAS:
+        check(file.parent.resolve() == file.parent and file.is_symlink()
+              and os.readlink(file) == "apm.launch", "changed MAVROS launch link")
+        check(s.load(HERE.parent)["mavros"]["version"] == "08142be72799b2685f89fde317756c1a9507e327",
+              "unreviewed MAVROS source revision")
+        original = file.with_name("apm.launch")
+        check(not original.is_symlink() and original.is_file() and original.resolve() == original
+              and original.stat().st_nlink == 1, "invalid MAVROS launch target")
+        text = original.read_bytes()
+        check(s.sha(text) == APM_DIGEST, "changed MAVROS launch content")
+        return text
+    check(not file.is_symlink() and file.resolve() == file and file.is_file(),
+          "linked resource consumer: " + rel)
+    return file.read_bytes()
+
+
 def omit_examples(pkg):
     pkg = pkg.absolute()
     prefix = pkg / "opt/ros/noetic"
@@ -198,13 +221,16 @@ def omit_examples(pkg):
         file = prefix / rel
         check(file.resolve() == file and file.is_file() and file.stat().st_nlink == 1
               and s.sha(file.read_bytes()) == expected, "changed example or editor input")
-    for file in (prefix / "share").rglob("*"):
-        if file.relative_to(prefix).as_posix() in OMITTED:
+    share = prefix / "share"
+    check(share.resolve() == share and share.is_dir(), "linked resource directory")
+    for file in share.rglob("*"):
+        rel = file.relative_to(prefix).as_posix()
+        if rel in OMITTED:
             continue
-        if file.suffix.lower() in {".launch", ".xml", ".rviz", ".xacro", ".urdf", ".test",
-                                  ".yaml", ".yml", ".py", ".ui", ".qrc"} and file.is_file():
-            check(file.resolve() == file, "linked resource consumer")
-            text = file.read_bytes()
+        if file.is_symlink() or rel == APM_ALIAS or (file.suffix.lower() in {
+                ".launch", ".xml", ".rviz", ".xacro", ".urdf", ".test", ".yaml", ".yml", ".py", ".ui", ".qrc"
+        } and file.is_file()):
+            text = resource_consumer(prefix, file)
             check(not any(name in text for name in names), "reference to omitted example or editor source")
     # The desktop launch path is installed outside the share directory.
     objects = prefix / "lib/python3/dist-packages"

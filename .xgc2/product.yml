@@ -2,7 +2,7 @@ schema: xgc2.product.v1
 id: xgc-ros-noetic
 name: Noetic for Ubuntu 24.04
 kind: toolchain-apt
-version: 1.0.1-2
+version: 1.0.1-3
 summary: Selected ROS 1 Noetic packages and headless Gazebo Classic 11 in an isolated prefix on Ubuntu 24.04.
 apt:
   distribution: noble
@@ -40,4 +40,4 @@ release:
   workflow: release.yml
   ci_workflow: ci.yml
   apt_versions:
-    noble: 1.0.1-2~noble
+    noble: 1.0.1-3~noble

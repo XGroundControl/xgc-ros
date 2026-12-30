@@ -46,7 +46,7 @@ replaces the older `xgc2-ros-noetic` package. Check the component list before
 changing an existing environment.
 
 ```sh
-deb="debs/xgc-ros-noetic_1.0.1-2~noble_$(dpkg --print-architecture).deb"
+deb="debs/xgc-ros-noetic_1.0.1-3~noble_$(dpkg --print-architecture).deb"
 dpkg-deb --info "$deb"
 sudo apt install "./$deb"
 source /opt/ros/noetic/setup.bash
